@@ -87,7 +87,7 @@ def fig_rules(e1d, out):
     chn = named["change"]   # N1 ran in a later stage with its own R0; its change is against that R0
     get = lambda g, arm, c: (chn if c == "N1-R0" else ch)[f"{g}|{arm}|{c}|cost_q"]
     rows = ["panel"] + sorted(models, key=lambda k: -get(k, "english", "F1-R0")[0])
-    series = [("R1-R0", "General rule (R1)", MINT, MINT_STROKE),
+    series = [("R1-R0", "General rule (R1)", "white", MUTED),
               ("N1-R0", "Name only (N1)", GOLD, "#835D20"),
               ("F1-R0", "Targeted rule (F1)", TEAL, "#205966")]
     style()
@@ -102,7 +102,7 @@ def fig_rules(e1d, out):
         for index, (key, name, fill, edge) in enumerate(series):
             xs = [i + (index - 1) * 0.265 for i in range(len(rows))]
             means, low, high = zip(*(get(g, arm, key) for g in rows))
-            ax.bar(xs, means, 0.235, color=fill, edgecolor=edge, lw=0.32, label=name)
+            ax.bar(xs, means, 0.235, color=fill, edgecolor=edge, lw=0.6 if key == "R1-R0" else 0.32, label=name)
             ax.vlines(xs, low, high, colors=INK, lw=0.55)
             for x, m, lo, hi in zip(xs, means, low, high):
                 if lo <= 0 <= hi:
@@ -131,6 +131,7 @@ def fig_tristate(e1d, out):
     models = list(d["eligible"])
     cats = [("unknown", "Unknown", TEAL, TEAL_STROKE), ("supported", "Supported", MINT, MINT_STROKE),
             ("contradicted", "Contradicted", CORAL, CORAL_STROKE), ("absent", "Not listed", "white", MUTED)]
+    hatches = {"contradicted": "////"}
     share = lambda g, arm, grp, t: st[f"{g}|{arm}|S|{grp}|{t}"][0] + (st[f"{g}|{arm}|S|{grp}|conflict"][0] if t == "absent" else 0)
     order_key = lambda k: -(share(k, "english", "q", "unknown") + share(k, "english", "u", "unknown"))
     rows = ["panel"] + sorted(models, key=order_key)
@@ -151,7 +152,8 @@ def fig_tristate(e1d, out):
                 for t, _, fc, ec in cats:
                     w = share(g, arm, grp, t)
                     if w > 0:
-                        ax.barh(ys[g] + off, w, left=x, height=bh, color=fc, edgecolor=ec, linewidth=0.4, zorder=2)
+                        ax.barh(ys[g] + off, w, left=x, height=bh, color=fc, edgecolor=ec,
+                                hatch=hatches.get(t), linewidth=0.4, zorder=2)
                     x += w
         ax.set_xlim(0, 1)
         ax.set_xticks([0, 0.5, 1])
@@ -165,7 +167,7 @@ def fig_tristate(e1d, out):
     axes[0].tick_params(axis="y", pad=2)
     axes[0].get_yticklabels()[0].set_fontweight("bold")
     axes[0].set_ylim(len(rows) - 0.7 + 0.3, -0.6)
-    handles = [Patch(facecolor=fc, edgecolor=ec, linewidth=0.5) for _, _, fc, ec in cats]
+    handles = [Patch(facecolor=fc, edgecolor=ec, hatch=hatches.get(t), linewidth=0.5) for t, _, fc, ec in cats]
     fig.legend(handles, [c[1] for c in cats], loc="upper left", bbox_to_anchor=(0.01, 1.0), ncol=4, frameon=False,
                fontsize=FS_SMALL, handlelength=1.0, handleheight=0.8, handletextpad=0.35, columnspacing=0.9, borderaxespad=0.1)
     fig.text((left_in + (COL_IN - left_in) / 2) / COL_IN, 0.06 / h,

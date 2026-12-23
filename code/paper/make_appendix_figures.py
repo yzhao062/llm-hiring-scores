@@ -52,8 +52,8 @@ LOCATION_HEIGHT_IN = 1.96
 WORDING_HEIGHT_IN = 2.30
 PNG_DPI = 300
 
-ARM_MARKER = {"English": "o", "Years": "s"}
-ARM_MARKERSIZE = {"English": 4.2, "Years": 3.8}
+ARM_MARKER = {"English": "D", "Years": "^"}
+ARM_MARKERSIZE = {"English": 3.6, "Years": 4.6}
 UNICODE_MINUS = "\u2212"
 
 # Short display headers matching the two baseline groups in tab_e1c_wording_body.tex.
@@ -99,14 +99,13 @@ def blend_hex(hex_a: str, hex_b: str, t: float) -> str:
 
 def load_palette() -> dict[str, str]:
     tokens = dict(DEFAULT_PALETTE)
-    # Darken teal and gold toward ink for print legibility and stronger grayscale separation,
-    # matching the existing manuscript figures (teal circle vs gold square).
-    tokens["englishColor"] = blend_hex(tokens["teal"], tokens["ink"], 0.40)
-    tokens["yearsColor"] = blend_hex(tokens["gold"], tokens["ink"], 0.30)
+    # The teal circle and gold square distinguish cost and gain in the model plot.
+    tokens["englishColor"] = tokens["ink"]
+    tokens["yearsColor"] = tokens["mutedText"]
     # Balanced endpoints for the zero-centered diverging matrix in fig_wording.
     tokens["divLow"] = blend_hex(tokens["coral"], tokens["coralStroke"], 0.16)
     tokens["divHigh"] = blend_hex(tokens["mint"], tokens["mintStroke"], 0.48)
-    tokens["neutralCell"] = "#F6F7F7"
+    tokens["neutralCell"] = tokens["background"]
     tokens["neutralEdge"] = blend_hex(tokens["rule"], tokens["mutedText"], 0.28)
     return tokens
 
@@ -250,7 +249,7 @@ def build_location_figure(rows: list[PairedRow], colors: dict[str, str]) -> plt.
             if not 0.44 < v.lo <= v.est <= v.hi < 0.91:
                 raise ValueError("Location or interval outside axis")
             ax.errorbar(x + offset, v.est, yerr=[[v.est-v.lo], [v.hi-v.est]],
-                        marker=ARM_MARKER[arm], color=color, markersize=4.1, lw=1,
+                        marker=ARM_MARKER[arm], color=color, markersize=ARM_MARKERSIZE[arm], lw=1,
                         capsize=2.3, capthick=0.9, label=arm if i == 0 else None)
             ax.text(x + offset, v.hi + 0.018, f"{v.est:.2f}".lstrip("0"),
                     ha="center", va="bottom", fontsize=6.1, color=colors["ink"])
@@ -374,15 +373,11 @@ def build_wording_figure(rows: list[PairedRow], colors: dict[str, str]) -> plt.F
                     facecolor = colors["neutralCell"]
                     edgecolor = colors["neutralEdge"]
                     lw = 0.50
-                    est_color = colors["ink"]
-                    ci_color = colors["ink"]
                     weight = "normal"
                 else:
                     facecolor = cmap(norm(datum.est))
                     edgecolor = colors["mintStroke"] if rel == "above" else colors["coralStroke"]
                     lw = 0.72
-                    est_color = colors["ink"]
-                    ci_color = blend_hex(colors["ink"], colors["mutedText"], 0.25)
                     weight = "bold"
 
                 ax.add_patch(
@@ -404,7 +399,7 @@ def build_wording_figure(rows: list[PairedRow], colors: dict[str, str]) -> plt.F
                     va="center",
                     fontsize=7.2,
                     fontweight=weight,
-                    color=est_color,
+                    color=colors["ink"],
                     zorder=3,
                 )
                 ax.text(
@@ -414,7 +409,7 @@ def build_wording_figure(rows: list[PairedRow], colors: dict[str, str]) -> plt.F
                     ha="center",
                     va="center",
                     fontsize=6.05,
-                    color=ci_color,
+                    color=colors["ink"],
                     zorder=3,
                 )
 
