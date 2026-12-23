@@ -1,0 +1,24 @@
+{
+ "key": "C05643",
+ "include": true,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "matching_or_ranking"
+ },
+ "criterion2_evaluation": {
+  "value": "benchmark"
+ },
+ "label_meaning": {
+  "axes": []
+ },
+ "endpoint": {
+  "axes": []
+ },
+ "missing_evidence": {
+  "category": "unknown",
+  "where": "model_prompt"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

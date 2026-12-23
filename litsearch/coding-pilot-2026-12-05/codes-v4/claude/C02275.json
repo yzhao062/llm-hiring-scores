@@ -1,0 +1,28 @@
+{
+ "key": "C02275",
+ "include": false,
+ "criterion1_system": {
+  "value": "other_ml",
+  "task": "audit_of_hiring_system"
+ },
+ "criterion2_evaluation": {
+  "value": "experiment"
+ },
+ "label_meaning": {
+  "axes": [
+   "vii_constructed_ordering"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "vii_constructed_ordering"
+  ]
+ },
+ "missing_evidence": {
+  "category": "not_applicable",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "yes"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "matching-skillspan": "not_applicable",
+ "matching-efficient-encoders": "not_applicable",
+ "matching-confit-v1": "no_rule",
+ "matching-confit-v2": "no_rule",
+ "matching-confit-v3": "no_rule",
+ "matching-competence-matching": "no_rule",
+ "matching-chekin-interpretable": "stated",
+ "interviews-recruitview": "no_rule",
+ "interviews-e-avi": "stated",
+ "interviews-interviewbench": "stated",
+ "interviews-zara": "stated",
+ "interviews-voice-ai-in-firms": "stated",
+ "interviews-better-together": "stated",
+ "validity-human-llm-matching": "no_rule",
+ "validity-invisible-filters": "no_rule",
+ "validity-jobfair": "stated",
+ "validity-rozado-position-gender": "no_rule",
+ "validity-prompt-injection": "no_rule",
+ "validity-evaluating-pitfalls": "no_rule",
+ "validity-measuring-validity": "no_rule"
+}

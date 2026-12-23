@@ -1,0 +1,186 @@
+{
+ "sheet": "human-codes-2026-12-19.csv",
+ "papers": 30,
+ "excluded": [],
+ "against": {
+  "final": {
+   "include": {
+    "n": 30,
+    "agreement": 0.933,
+    "kappa": 0.81,
+    "human_yes": 22,
+    "reference_yes": 24
+   },
+   "missing": {
+    "n": 30,
+    "agreement": 0.767,
+    "kappa": 0.61,
+    "human_yes": 0,
+    "reference_yes": 0
+   },
+   "missing_3way": {
+    "n": 30,
+    "agreement": 0.833,
+    "kappa": 0.71,
+    "human_yes": 0,
+    "reference_yes": 0
+   },
+   "statement_truth": {
+    "n": 30,
+    "agreement": 0.933,
+    "kappa": 0.0,
+    "human_yes": 0,
+    "reference_yes": 2
+   },
+   "post_hire": {
+    "n": 30,
+    "agreement": 1.0,
+    "kappa": 1.0,
+    "human_yes": 1,
+    "reference_yes": 1
+   }
+  },
+  "claude": {
+   "include": {
+    "n": 30,
+    "agreement": 0.967,
+    "kappa": 0.91,
+    "human_yes": 22,
+    "reference_yes": 23
+   },
+   "missing": {
+    "n": 30,
+    "agreement": 0.767,
+    "kappa": 0.63,
+    "human_yes": 0,
+    "reference_yes": 0
+   },
+   "missing_3way": {
+    "n": 30,
+    "agreement": 0.833,
+    "kappa": 0.71,
+    "human_yes": 0,
+    "reference_yes": 0
+   },
+   "statement_truth": {
+    "n": 30,
+    "agreement": 0.9,
+    "kappa": 0.0,
+    "human_yes": 0,
+    "reference_yes": 3
+   },
+   "post_hire": {
+    "n": 30,
+    "agreement": 0.967,
+    "kappa": 0.65,
+    "human_yes": 1,
+    "reference_yes": 2
+   }
+  },
+  "agy": {
+   "include": {
+    "n": 30,
+    "agreement": 0.967,
+    "kappa": 0.91,
+    "human_yes": 22,
+    "reference_yes": 23
+   },
+   "missing": {
+    "n": 30,
+    "agreement": 0.767,
+    "kappa": 0.6,
+    "human_yes": 0,
+    "reference_yes": 0
+   },
+   "missing_3way": {
+    "n": 30,
+    "agreement": 0.8,
+    "kappa": 0.64,
+    "human_yes": 0,
+    "reference_yes": 0
+   },
+   "statement_truth": {
+    "n": 30,
+    "agreement": 0.933,
+    "kappa": 0.0,
+    "human_yes": 0,
+    "reference_yes": 2
+   },
+   "post_hire": {
+    "n": 30,
+    "agreement": 0.967,
+    "kappa": 0.65,
+    "human_yes": 1,
+    "reference_yes": 2
+   }
+  }
+ },
+ "disagreements_with_final": [
+  {
+   "key": "K08",
+   "field": "missing",
+   "human": "negative",
+   "final": "unknown"
+  },
+  {
+   "key": "C04973",
+   "field": "statement_truth",
+   "human": false,
+   "final": true
+  },
+  {
+   "key": "K11",
+   "field": "missing",
+   "human": "present",
+   "final": "no_rule_stated"
+  },
+  {
+   "key": "C05035",
+   "field": "missing",
+   "human": "not_applicable",
+   "final": "no_rule_stated"
+  },
+  {
+   "key": "C05687",
+   "field": "missing",
+   "human": "not_applicable",
+   "final": "no_rule_stated"
+  },
+  {
+   "key": "C05687",
+   "field": "statement_truth",
+   "human": false,
+   "final": true
+  },
+  {
+   "key": "C02670",
+   "field": "include",
+   "human": false,
+   "final": true
+  },
+  {
+   "key": "C02670",
+   "field": "missing",
+   "human": "unknown",
+   "final": "no_rule_stated"
+  },
+  {
+   "key": "X00207",
+   "field": "include",
+   "human": false,
+   "final": true
+  },
+  {
+   "key": "C07410",
+   "field": "missing",
+   "human": "negative",
+   "final": "unknown"
+  },
+  {
+   "key": "K09",
+   "field": "missing",
+   "human": "no_rule_stated",
+   "final": "negative"
+  }
+ ]
+}

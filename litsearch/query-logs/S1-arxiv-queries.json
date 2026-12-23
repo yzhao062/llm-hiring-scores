@@ -1,0 +1,518 @@
+[
+ {
+  "query": "((ti:resume OR abs:resume) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 174,
+  "n_kept": 152,
+  "run_at_utc": "2026-12-05T05:19:52Z"
+ },
+ {
+  "query": "((ti:\"curriculum vitae\" OR abs:\"curriculum vitae\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:19:55Z"
+ },
+ {
+  "query": "((ti:CV OR abs:CV) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 134,
+  "n_kept": 17,
+  "run_at_utc": "2026-12-05T05:19:59Z"
+ },
+ {
+  "query": "((ti:hiring OR abs:hiring) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 179,
+  "n_kept": 139,
+  "run_at_utc": "2026-12-05T05:20:03Z"
+ },
+ {
+  "query": "((ti:recruitment OR abs:recruitment) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 272,
+  "n_kept": 226,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "((ti:\"job matching\" OR abs:\"job matching\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 19,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:20:17Z"
+ },
+ {
+  "query": "((ti:\"person-job fit\" OR abs:\"person-job fit\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 4,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:20:20Z"
+ },
+ {
+  "query": "((ti:\"candidate screening\" OR abs:\"candidate screening\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 4,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:24Z"
+ },
+ {
+  "query": "((ti:\"job interview\" OR abs:\"job interview\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 13,
+  "n_kept": 8,
+  "run_at_utc": "2026-12-05T05:20:27Z"
+ },
+ {
+  "query": "((ti:\"interview assessment\" OR abs:\"interview assessment\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 4,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:20:30Z"
+ },
+ {
+  "query": "((ti:\"talent assessment\" OR abs:\"talent assessment\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:20:34Z"
+ },
+ {
+  "query": "((ti:applicant OR abs:applicant) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 3000,
+  "n_kept": 23,
+  "run_at_utc": "2026-12-05T05:21:43Z"
+ },
+ {
+  "query": "((ti:\"job posting\" OR abs:\"job posting\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 38,
+  "n_kept": 19,
+  "run_at_utc": "2026-12-05T05:21:47Z"
+ },
+ {
+  "query": "((ti:\"skill extraction\" OR abs:\"skill extraction\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 29,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:21:50Z"
+ },
+ {
+  "query": "((ti:recruiter OR abs:recruiter) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 272,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:26:54Z"
+ },
+ {
+  "query": "((ti:\"job description\" OR abs:\"job description\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 36,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:26:57Z"
+ },
+ {
+  "query": "((ti:\"job advertisement\" OR abs:\"job advertisement\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 12,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:27:01Z"
+ },
+ {
+  "query": "((ti:\"job ad\" OR abs:\"job ad\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 13,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:27:04Z"
+ },
+ {
+  "query": "((ti:\"job recommendation\" OR abs:\"job recommendation\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 13,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:27:08Z"
+ },
+ {
+  "query": "((ti:\"person-job\" OR abs:\"person-job\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 7,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:27:11Z"
+ },
+ {
+  "query": "((ti:\"job seeker\" OR abs:\"job seeker\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 19,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:27:15Z"
+ },
+ {
+  "query": "((ti:interviewer OR abs:interviewer) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 877,
+  "n_kept": 35,
+  "run_at_utc": "2026-12-05T05:27:39Z"
+ },
+ {
+  "query": "((ti:\"labor market\" OR abs:\"labor market\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 69,
+  "n_kept": 34,
+  "run_at_utc": "2026-12-05T05:27:42Z"
+ },
+ {
+  "query": "((ti:employment OR abs:employment) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 140,
+  "n_kept": 79,
+  "run_at_utc": "2026-12-05T05:27:46Z"
+ },
+ {
+  "query": "((ti:employer OR abs:employer) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 140,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:27:52Z"
+ },
+ {
+  "query": "((ti:talent OR abs:talent) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 44,
+  "n_kept": 19,
+  "run_at_utc": "2026-12-05T05:27:55Z"
+ },
+ {
+  "query": "((ti:vacancy OR abs:vacancy) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 14,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:27:59Z"
+ },
+ {
+  "query": "((ti:\"human resources\" OR abs:\"human resources\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 45,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:28:03Z"
+ },
+ {
+  "query": "((ti:\"human resource\" OR abs:\"human resource\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 45,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:28:07Z"
+ },
+ {
+  "query": "((ti:workforce OR abs:workforce) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 93,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:28:11Z"
+ },
+ {
+  "query": "((ti:applicant OR abs:applicant) AND (ti:hiring OR abs:hiring OR ti:recruitment OR abs:recruitment OR ti:resume OR abs:resume OR ti:job OR abs:job OR ti:candidate OR abs:candidate) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 680,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:28:27Z"
+ },
+ {
+  "query": "((ti:candidate OR abs:candidate) AND (ti:interview OR abs:interview OR ti:hiring OR abs:hiring OR ti:job OR abs:job OR ti:recruitment OR abs:recruitment) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 138,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:28:32Z"
+ },
+ {
+  "query": "((ti:interview OR abs:interview) AND (ti:hiring OR abs:hiring OR ti:candidate OR abs:candidate OR ti:job OR abs:job OR ti:recruitment OR abs:recruitment OR ti:applicant OR abs:applicant) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 189,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:28:36Z"
+ },
+ {
+  "query": "((ti:\"skill extraction\" OR abs:\"skill extraction\") AND (ti:job OR abs:job OR ti:resume OR abs:resume OR ti:hiring OR abs:hiring) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 19,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:28:40Z"
+ },
+ {
+  "query": "((ti:resume OR abs:resume) AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 45,
+  "n_kept": 19,
+  "run_at_utc": "2026-12-05T05:28:43Z"
+ },
+ {
+  "query": "((ti:hiring OR abs:hiring) AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 51,
+  "n_kept": 16,
+  "run_at_utc": "2026-12-05T05:28:47Z"
+ },
+ {
+  "query": "((ti:recruitment OR abs:recruitment) AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 105,
+  "n_kept": 33,
+  "run_at_utc": "2026-12-05T05:28:51Z"
+ },
+ {
+  "query": "((ti:\"job matching\" OR abs:\"job matching\") AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 11,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:28:55Z"
+ },
+ {
+  "query": "((ti:\"job recommendation\" OR abs:\"job recommendation\") AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 8,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:28:58Z"
+ },
+ {
+  "query": "((ti:\"person-job fit\" OR abs:\"person-job fit\") AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:29:02Z"
+ },
+ {
+  "query": "((ti:\"job interview\" OR abs:\"job interview\") AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:29:05Z"
+ },
+ {
+  "query": "((ti:\"job description\" OR abs:\"job description\") AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 15,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:29:09Z"
+ },
+ {
+  "query": "((ti:\"job posting\" OR abs:\"job posting\") AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 25,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:29:12Z"
+ },
+ {
+  "query": "((ti:\"candidate screening\" OR abs:\"candidate screening\") AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 5,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:29:16Z"
+ },
+ {
+  "query": "((ti:talent OR abs:talent) AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 39,
+  "n_kept": 14,
+  "run_at_utc": "2026-12-05T05:29:19Z"
+ },
+ {
+  "query": "((ti:\"skill extraction\" OR abs:\"skill extraction\") AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 16,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:29:23Z"
+ },
+ {
+  "query": "((ti:recruiter OR abs:recruiter) AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 105,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:29:27Z"
+ },
+ {
+  "query": "((ti:applicant OR abs:applicant) AND (ti:hiring OR abs:hiring OR ti:recruitment OR abs:recruitment OR ti:resume OR abs:resume OR ti:job OR abs:job OR ti:candidate OR abs:candidate) AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 274,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:29:36Z"
+ },
+ {
+  "query": "((ti:\"job application\" OR abs:\"job application\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 14,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:30:20Z"
+ },
+ {
+  "query": "((ti:\"cover letter\" OR abs:\"cover letter\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 3,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:30:36Z"
+ },
+ {
+  "query": "((ti:\"personnel selection\" OR abs:\"personnel selection\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 4,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:30:41Z"
+ },
+ {
+  "query": "((ti:\"employee selection\" OR abs:\"employee selection\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:30:46Z"
+ },
+ {
+  "query": "((ti:hirability OR abs:hirability) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:30:50Z"
+ },
+ {
+  "query": "((ti:employability OR abs:employability) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 140,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:30:57Z"
+ },
+ {
+  "query": "((ti:\"job market\" OR abs:\"job market\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 21,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:02Z"
+ },
+ {
+  "query": "((ti:\"labour market\" OR abs:\"labour market\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 15,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:31:09Z"
+ },
+ {
+  "query": "((ti:LinkedIn OR abs:LinkedIn) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 37,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:18Z"
+ },
+ {
+  "query": "((ti:staffing OR abs:staffing) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 21,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:23Z"
+ },
+ {
+  "query": "((ti:headhunter OR abs:headhunter) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:31Z"
+ },
+ {
+  "query": "((ti:ESCO OR abs:ESCO) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 19,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:36Z"
+ },
+ {
+  "query": "((ti:\"job title\" OR abs:\"job title\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 17,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:42Z"
+ },
+ {
+  "query": "((ti:\"job recommender\" OR abs:\"job recommender\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 13,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:46Z"
+ },
+ {
+  "query": "((ti:\"reciprocal recommendation\" OR abs:\"reciprocal recommendation\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:50Z"
+ },
+ {
+  "query": "((ti:\"video interview\" OR abs:\"video interview\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 3,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:55Z"
+ },
+ {
+  "query": "((ti:\"mock interview\" OR abs:\"mock interview\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 3,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:59Z"
+ },
+ {
+  "query": "((ti:\"AI interviewer\" OR abs:\"AI interviewer\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 8,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:32:03Z"
+ },
+ {
+  "query": "((ti:\"structured interview\" OR abs:\"structured interview\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 142,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:32:08Z"
+ },
+ {
+  "query": "((ti:\"interview questions\" OR abs:\"interview questions\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 10,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:32:21Z"
+ },
+ {
+  "query": "((ti:\"applicant tracking\" OR abs:\"applicant tracking\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 8,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:32:28Z"
+ },
+ {
+  "query": "((ti:skill OR abs:skill) AND (ti:\"job posting\" OR abs:\"job posting\" OR ti:\"job description\" OR abs:\"job description\" OR ti:resume OR abs:resume OR ti:hiring OR abs:hiring OR ti:recruitment OR abs:recruitment) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 64,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:32:33Z"
+ },
+ {
+  "query": "((ti:fairness OR abs:fairness) AND (ti:hiring OR abs:hiring OR ti:resume OR abs:resume OR ti:recruitment OR abs:recruitment OR ti:\"job applicants\" OR abs:\"job applicants\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 61,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:32:38Z"
+ },
+ {
+  "query": "((ti:\"gender bias\" OR abs:\"gender bias\") AND (ti:hiring OR abs:hiring OR ti:resume OR abs:resume OR ti:recruitment OR abs:recruitment OR ti:\"job\" OR abs:\"job\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 23,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:32:42Z"
+ },
+ {
+  "query": "((ti:\"racial bias\" OR abs:\"racial bias\") AND (ti:hiring OR abs:hiring OR ti:resume OR abs:resume OR ti:recruitment OR abs:recruitment OR ti:\"job\" OR abs:\"job\") AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 7,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:32:45Z"
+ },
+ {
+  "query": "((ti:audit OR abs:audit) AND (ti:hiring OR abs:hiring OR ti:resume OR abs:resume OR ti:recruitment OR abs:recruitment) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 48,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:32:49Z"
+ },
+ {
+  "query": "((ti:\"human oversight\" OR abs:\"human oversight\") AND (ti:hiring OR abs:hiring OR ti:resume OR abs:resume OR ti:recruitment OR abs:recruitment OR ti:employment OR abs:employment) AND (ti:\"large language model\" OR abs:\"large language model\" OR ti:LLM OR abs:LLM OR ti:GPT OR abs:GPT OR ti:ChatGPT OR abs:ChatGPT OR ti:\"language model\" OR abs:\"language model\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:32:53Z"
+ },
+ {
+  "query": "((ti:\"job title\" OR abs:\"job title\") AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 20,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:32:58Z"
+ },
+ {
+  "query": "((ti:ESCO OR abs:ESCO) AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 11,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:33:01Z"
+ },
+ {
+  "query": "((ti:\"labor market\" OR abs:\"labor market\") AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 62,
+  "n_kept": 8,
+  "run_at_utc": "2026-12-05T05:33:13Z"
+ },
+ {
+  "query": "((ti:employment OR abs:employment) AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 113,
+  "n_kept": 28,
+  "run_at_utc": "2026-12-05T05:33:23Z"
+ },
+ {
+  "query": "((ti:interviewer OR abs:interviewer) AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 515,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:33:37Z"
+ },
+ {
+  "query": "((ti:\"job seeker\" OR abs:\"job seeker\") AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 13,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:33:41Z"
+ },
+ {
+  "query": "((ti:\"job advertisement\" OR abs:\"job advertisement\") AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 12,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:33:45Z"
+ },
+ {
+  "query": "((ti:\"job application\" OR abs:\"job application\") AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 5,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:33:48Z"
+ },
+ {
+  "query": "((ti:\"cover letter\" OR abs:\"cover letter\") AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 3,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:33:53Z"
+ },
+ {
+  "query": "((ti:LinkedIn OR abs:LinkedIn) AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 30,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:33:56Z"
+ },
+ {
+  "query": "((ti:skill OR abs:skill) AND (ti:\"job posting\" OR abs:\"job posting\" OR ti:\"job description\" OR abs:\"job description\" OR ti:resume OR abs:resume OR ti:hiring OR abs:hiring OR ti:recruitment OR abs:recruitment) AND (ti:\"generative AI\" OR abs:\"generative AI\" OR ti:transformer OR abs:transformer OR ti:BERT OR abs:BERT OR ti:NLP OR abs:NLP OR ti:\"natural language processing\" OR abs:\"natural language processing\")) AND (cat:cs.CL OR cat:cs.AI OR cat:cs.CY OR cat:cs.IR OR cat:cs.HC OR cat:cs.LG OR cat:econ.GN) AND submittedDate:[202301010000 TO 202610042359]",
+  "n_returned": 48,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:34:00Z"
+ }
+]

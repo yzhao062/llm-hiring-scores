@@ -1,0 +1,386 @@
+[
+ {
+  "query": "field experiment AI interviewer hiring",
+  "n_returned": 400,
+  "n_kept": 42,
+  "run_at_utc": "2026-12-05T05:22:38Z"
+ },
+ {
+  "query": "voice AI automated job interviews",
+  "n_returned": 400,
+  "n_kept": 106,
+  "run_at_utc": "2026-12-05T05:22:40Z"
+ },
+ {
+  "query": "randomized controlled trial AI screening hiring firm",
+  "n_returned": 200,
+  "n_kept": 13,
+  "run_at_utc": "2026-12-05T05:22:42Z"
+ },
+ {
+  "query": "large language model hiring experiment labor market",
+  "n_returned": 400,
+  "n_kept": 62,
+  "run_at_utc": "2026-12-05T05:22:45Z"
+ },
+ {
+  "query": "AI-assisted hiring decisions randomized experiment recruiters",
+  "n_returned": 200,
+  "n_kept": 26,
+  "run_at_utc": "2026-12-05T05:22:47Z"
+ },
+ {
+  "query": "generative AI labor market job applicants",
+  "n_returned": 400,
+  "n_kept": 85,
+  "run_at_utc": "2026-12-05T05:22:49Z"
+ },
+ {
+  "query": "LLM-generated resume cover letter applicants",
+  "n_returned": 247,
+  "n_kept": 34,
+  "run_at_utc": "2026-12-05T05:22:51Z"
+ },
+ {
+  "query": "algorithmic hiring audit language model",
+  "n_returned": 200,
+  "n_kept": 19,
+  "run_at_utc": "2026-12-05T05:22:53Z"
+ },
+ {
+  "query": "human oversight AI hiring decisions",
+  "n_returned": 200,
+  "n_kept": 11,
+  "run_at_utc": "2026-12-05T05:22:55Z"
+ },
+ {
+  "query": "large language model resume screening",
+  "n_returned": 400,
+  "n_kept": 165,
+  "run_at_utc": "2026-12-05T05:22:58Z"
+ },
+ {
+  "query": "LLM resume ranking",
+  "n_returned": 400,
+  "n_kept": 59,
+  "run_at_utc": "2026-12-05T05:23:00Z"
+ },
+ {
+  "query": "GPT resume",
+  "n_returned": 400,
+  "n_kept": 81,
+  "run_at_utc": "2026-12-05T05:23:02Z"
+ },
+ {
+  "query": "ChatGPT resume",
+  "n_returned": 400,
+  "n_kept": 51,
+  "run_at_utc": "2026-12-05T05:23:05Z"
+ },
+ {
+  "query": "large language model CV",
+  "n_returned": 400,
+  "n_kept": 66,
+  "run_at_utc": "2026-12-05T05:23:07Z"
+ },
+ {
+  "query": "resume perturbation LLM",
+  "n_returned": 200,
+  "n_kept": 12,
+  "run_at_utc": "2026-12-05T05:23:09Z"
+ },
+ {
+  "query": "prompt injection resume",
+  "n_returned": 200,
+  "n_kept": 18,
+  "run_at_utc": "2026-12-05T05:23:12Z"
+ },
+ {
+  "query": "language model gender bias resume",
+  "n_returned": 400,
+  "n_kept": 38,
+  "run_at_utc": "2026-12-05T05:23:14Z"
+ },
+ {
+  "query": "embedding resume ranking bias",
+  "n_returned": 400,
+  "n_kept": 81,
+  "run_at_utc": "2026-12-05T05:23:16Z"
+ },
+ {
+  "query": "BERT resume parsing",
+  "n_returned": 800,
+  "n_kept": 225,
+  "run_at_utc": "2026-12-05T05:23:19Z"
+ },
+ {
+  "query": "LLM hiring bias",
+  "n_returned": 400,
+  "n_kept": 50,
+  "run_at_utc": "2026-12-05T05:23:21Z"
+ },
+ {
+  "query": "ChatGPT hiring",
+  "n_returned": 400,
+  "n_kept": 48,
+  "run_at_utc": "2026-12-05T05:23:23Z"
+ },
+ {
+  "query": "GPT hiring discrimination",
+  "n_returned": 200,
+  "n_kept": 25,
+  "run_at_utc": "2026-12-05T05:23:26Z"
+ },
+ {
+  "query": "large language model recruitment",
+  "n_returned": 400,
+  "n_kept": 61,
+  "run_at_utc": "2026-12-05T05:23:29Z"
+ },
+ {
+  "query": "LLM recruitment candidate",
+  "n_returned": 400,
+  "n_kept": 62,
+  "run_at_utc": "2026-12-05T05:23:31Z"
+ },
+ {
+  "query": "generative AI recruitment",
+  "n_returned": 800,
+  "n_kept": 190,
+  "run_at_utc": "2026-12-05T05:23:33Z"
+ },
+ {
+  "query": "LLM candidate screening",
+  "n_returned": 200,
+  "n_kept": 11,
+  "run_at_utc": "2026-12-05T05:23:36Z"
+ },
+ {
+  "query": "large language model applicant",
+  "n_returned": 400,
+  "n_kept": 45,
+  "run_at_utc": "2026-12-05T05:23:38Z"
+ },
+ {
+  "query": "LLM talent acquisition",
+  "n_returned": 400,
+  "n_kept": 55,
+  "run_at_utc": "2026-12-05T05:23:40Z"
+ },
+ {
+  "query": "language model job matching",
+  "n_returned": 400,
+  "n_kept": 110,
+  "run_at_utc": "2026-12-05T05:23:42Z"
+ },
+ {
+  "query": "LLM job recommendation",
+  "n_returned": 200,
+  "n_kept": 27,
+  "run_at_utc": "2026-12-05T05:23:45Z"
+ },
+ {
+  "query": "person-job fit large language model",
+  "n_returned": 200,
+  "n_kept": 6,
+  "run_at_utc": "2026-12-05T05:23:47Z"
+ },
+ {
+  "query": "LLM job posting",
+  "n_returned": 400,
+  "n_kept": 95,
+  "run_at_utc": "2026-12-05T05:23:50Z"
+ },
+ {
+  "query": "large language model job description",
+  "n_returned": 200,
+  "n_kept": 14,
+  "run_at_utc": "2026-12-05T05:23:52Z"
+ },
+ {
+  "query": "skill extraction language model",
+  "n_returned": 400,
+  "n_kept": 45,
+  "run_at_utc": "2026-12-05T05:23:55Z"
+ },
+ {
+  "query": "LLM job requirement extraction",
+  "n_returned": 200,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:23:57Z"
+ },
+ {
+  "query": "language model occupation job title classification",
+  "n_returned": 400,
+  "n_kept": 53,
+  "run_at_utc": "2026-12-05T05:24:00Z"
+ },
+ {
+  "query": "large language model job interview",
+  "n_returned": 200,
+  "n_kept": 20,
+  "run_at_utc": "2026-12-05T05:24:02Z"
+ },
+ {
+  "query": "LLM interview assessment",
+  "n_returned": 200,
+  "n_kept": 20,
+  "run_at_utc": "2026-12-05T05:24:04Z"
+ },
+ {
+  "query": "AI interviewer large language model",
+  "n_returned": 200,
+  "n_kept": 17,
+  "run_at_utc": "2026-12-05T05:24:07Z"
+ },
+ {
+  "query": "LLM talent assessment",
+  "n_returned": 200,
+  "n_kept": 17,
+  "run_at_utc": "2026-12-05T05:24:09Z"
+ },
+ {
+  "query": "LLM employee selection validity",
+  "n_returned": 200,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:24:12Z"
+ },
+ {
+  "query": "ChatGPT personnel selection",
+  "n_returned": 200,
+  "n_kept": 13,
+  "run_at_utc": "2026-12-05T05:24:14Z"
+ },
+ {
+  "query": "ChatGPT job interview",
+  "n_returned": 200,
+  "n_kept": 11,
+  "run_at_utc": "2026-12-05T05:24:56Z"
+ },
+ {
+  "query": "ChatGPT recruitment job applicants",
+  "n_returned": 200,
+  "n_kept": 18,
+  "run_at_utc": "2026-12-05T05:24:58Z"
+ },
+ {
+  "query": "ChatGPT job seekers",
+  "n_returned": 200,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:25:00Z"
+ },
+ {
+  "query": "GPT talent assessment personality hiring",
+  "n_returned": 200,
+  "n_kept": 25,
+  "run_at_utc": "2026-12-05T05:25:03Z"
+ },
+ {
+  "query": "automated scoring of interview responses language model",
+  "n_returned": 200,
+  "n_kept": 15,
+  "run_at_utc": "2026-12-05T05:25:05Z"
+ },
+ {
+  "query": "LLM structured interview question generation",
+  "n_returned": 200,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:25:07Z"
+ },
+ {
+  "query": "LLM job description generation job advertisement",
+  "n_returned": 200,
+  "n_kept": 13,
+  "run_at_utc": "2026-12-05T05:25:10Z"
+ },
+ {
+  "query": "LLM resume parsing information extraction",
+  "n_returned": 200,
+  "n_kept": 10,
+  "run_at_utc": "2026-12-05T05:25:12Z"
+ },
+ {
+  "query": "LLM skill taxonomy ESCO job",
+  "n_returned": 310,
+  "n_kept": 61,
+  "run_at_utc": "2026-12-05T05:25:14Z"
+ },
+ {
+  "query": "LLM-based job recommendation fairness",
+  "n_returned": 200,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:25:17Z"
+ },
+ {
+  "query": "employment discrimination audit study ChatGPT",
+  "n_returned": 200,
+  "n_kept": 9,
+  "run_at_utc": "2026-12-05T05:25:19Z"
+ },
+ {
+  "query": "algorithm aversion recruiters AI recommendation experiment",
+  "n_returned": 200,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:25:21Z"
+ },
+ {
+  "query": "human-in-the-loop hiring LLM recruiters decision",
+  "n_returned": 200,
+  "n_kept": 11,
+  "run_at_utc": "2026-12-05T05:25:24Z"
+ },
+ {
+  "query": "multi-agent LLM recruitment",
+  "n_returned": 200,
+  "n_kept": 18,
+  "run_at_utc": "2026-12-05T05:25:26Z"
+ },
+ {
+  "query": "retrieval-augmented generation recruitment resume",
+  "n_returned": 400,
+  "n_kept": 60,
+  "run_at_utc": "2026-12-05T05:25:29Z"
+ },
+ {
+  "query": "generative AI human resource management hiring",
+  "n_returned": 200,
+  "n_kept": 29,
+  "run_at_utc": "2026-12-05T05:25:31Z"
+ },
+ {
+  "query": "resume job matching large language model",
+  "n_returned": 200,
+  "n_kept": 6,
+  "run_at_utc": "2026-12-05T05:27:36Z"
+ },
+ {
+  "query": "LLM interviewer conversational agent candidates",
+  "n_returned": 200,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:27:38Z"
+ },
+ {
+  "query": "name-based discrimination LLM hiring audit race gender",
+  "n_returned": 200,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:27:40Z"
+ },
+ {
+  "query": "large language model employer",
+  "n_returned": 200,
+  "n_kept": 16,
+  "run_at_utc": "2026-12-05T05:27:43Z"
+ },
+ {
+  "query": "generative AI talent assessment employment",
+  "n_returned": 200,
+  "n_kept": 32,
+  "run_at_utc": "2026-12-05T05:27:45Z"
+ },
+ {
+  "query": "LLM person-job matching employers job seekers",
+  "n_returned": 200,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:27:48Z"
+ }
+]

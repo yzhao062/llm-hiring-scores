@@ -1,0 +1,29 @@
+{
+ "key": "C00879",
+ "include": true,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "audit_of_hiring_system"
+ },
+ "criterion2_evaluation": {
+  "value": "audit"
+ },
+ "label_meaning": {
+  "axes": [
+   "iii_written_qualification_judgment"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "perturbation_audit",
+   "vii_constructed_ordering"
+  ]
+ },
+ "missing_evidence": {
+  "category": "no_rule_stated",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "yes"
+ }
+}

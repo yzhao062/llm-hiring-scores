@@ -1,0 +1,30 @@
+{
+ "key": "C05687",
+ "include": false,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "other"
+ },
+ "criterion2_evaluation": {
+  "value": "user_study"
+ },
+ "label_meaning": {
+  "axes": [
+   "ii_statement_truth",
+   "iv_rater_impression"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "ii_statement_truth",
+   "iv_rater_impression"
+  ]
+ },
+ "missing_evidence": {
+  "category": "no_rule_stated",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

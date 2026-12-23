@@ -1,0 +1,28 @@
+{
+ "key": "C04973",
+ "include": false,
+ "criterion1_system": {
+  "value": "transformer_nlp",
+  "task": "other"
+ },
+ "criterion2_evaluation": {
+  "value": "benchmark"
+ },
+ "label_meaning": {
+  "axes": [
+   "ii_statement_truth"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "ii_statement_truth"
+  ]
+ },
+ "missing_evidence": {
+  "category": "unknown",
+  "where": "scoring_step"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

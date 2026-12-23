@@ -1,0 +1,102 @@
+{
+ "K14": [
+  {
+   "field": "endpoint_axes",
+   "final_value": "perturbation_audit, vii_constructed_ordering"
+  }
+ ],
+ "K05": [
+  {
+   "field": "missing_category",
+   "final_value": "unknown"
+  },
+  {
+   "field": "missing_where",
+   "final_value": "training_target"
+  }
+ ],
+ "K10": [
+  {
+   "field": "endpoint_axes",
+   "final_value": "iv_rater_impression"
+  }
+ ],
+ "K15": [
+  {
+   "field": "label_axes",
+   "final_value": "none"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "perturbation_audit"
+  }
+ ],
+ "K17": [
+  {
+   "field": "missing_where",
+   "final_value": "author_analysis"
+  }
+ ],
+ "K06": [
+  {
+   "field": "system",
+   "final_value": "other_ml"
+  },
+  {
+   "field": "include",
+   "final_value": "false"
+  },
+  {
+   "field": "cost",
+   "final_value": "no"
+  }
+ ],
+ "K01": [
+  {
+   "field": "system",
+   "final_value": "llm"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "v_organizational_decision"
+  }
+ ],
+ "K08": [
+  {
+   "field": "endpoint_axes",
+   "final_value": "v_organizational_decision, vi_post_hire_outcome, iv_rater_impression"
+  },
+  {
+   "field": "missing_category",
+   "final_value": "unknown"
+  },
+  {
+   "field": "missing_where",
+   "final_value": "author_analysis"
+  }
+ ],
+ "K09": [
+  {
+   "field": "label_axes",
+   "final_value": "v_organizational_decision, i_source_grounding"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "v_organizational_decision, i_source_grounding"
+  }
+ ],
+ "K07": [
+  {
+   "field": "endpoint_axes",
+   "final_value": "i_source_grounding, iv_rater_impression, perturbation_audit"
+  },
+  {
+   "field": "missing_category",
+   "final_value": "unknown"
+  },
+  {
+   "field": "missing_where",
+   "final_value": "model_prompt"
+  }
+ ]
+}

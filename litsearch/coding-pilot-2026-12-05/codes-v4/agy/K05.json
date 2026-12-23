@@ -1,0 +1,30 @@
+{
+ "key": "K05",
+ "include": true,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "interview"
+ },
+ "criterion2_evaluation": {
+  "value": "benchmark"
+ },
+ "label_meaning": {
+  "axes": [
+   "iv_rater_impression",
+   "i_source_grounding"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "iv_rater_impression",
+   "i_source_grounding"
+  ]
+ },
+ "missing_evidence": {
+  "category": "no_rule_stated",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "yes"
+ }
+}

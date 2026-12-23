@@ -1,0 +1,28 @@
+{
+ "key": "C01301",
+ "include": true,
+ "criterion1_system": {
+  "value": "transformer_nlp",
+  "task": "matching_or_ranking"
+ },
+ "criterion2_evaluation": {
+  "value": "benchmark"
+ },
+ "label_meaning": {
+  "axes": [
+   "none"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "none"
+  ]
+ },
+ "missing_evidence": {
+  "category": "no_rule_stated",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "key": "K08",
+ "include": true,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "interview"
+ },
+ "criterion2_evaluation": {
+  "value": "field_experiment"
+ },
+ "label_meaning": {
+  "axes": [
+   "v_organizational_decision",
+   "vi_post_hire_outcome",
+   "iv_rater_impression"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "v_organizational_decision",
+   "vi_post_hire_outcome",
+   "iv_rater_impression"
+  ]
+ },
+ "missing_evidence": {
+  "category": "unknown",
+  "where": "model_prompt"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

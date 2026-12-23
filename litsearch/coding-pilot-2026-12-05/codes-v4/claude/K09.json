@@ -1,0 +1,30 @@
+{
+ "key": "K09",
+ "include": true,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "interview"
+ },
+ "criterion2_evaluation": {
+  "value": "field_experiment"
+ },
+ "label_meaning": {
+  "axes": [
+   "v_organizational_decision",
+   "i_source_grounding"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "v_organizational_decision",
+   "ii_statement_truth"
+  ]
+ },
+ "missing_evidence": {
+  "category": "negative",
+  "where": "scoring_step"
+ },
+ "cost_reported": {
+  "value": "yes"
+ }
+}

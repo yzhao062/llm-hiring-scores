@@ -1,0 +1,30 @@
+{
+ "key": "C04476",
+ "include": true,
+ "criterion1_system": {
+  "value": "transformer_nlp",
+  "task": "matching_or_ranking"
+ },
+ "criterion2_evaluation": {
+  "value": "benchmark"
+ },
+ "label_meaning": {
+  "axes": [
+   "v_organizational_decision",
+   "iii_written_qualification_judgment"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "v_organizational_decision",
+   "iii_written_qualification_judgment"
+  ]
+ },
+ "missing_evidence": {
+  "category": "no_rule_stated",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "yes"
+ }
+}

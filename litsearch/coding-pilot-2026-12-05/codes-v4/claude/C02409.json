@@ -1,0 +1,28 @@
+{
+ "key": "C02409",
+ "include": false,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "other"
+ },
+ "criterion2_evaluation": {
+  "value": "benchmark"
+ },
+ "label_meaning": {
+  "axes": [
+   "none"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "perturbation_audit"
+  ]
+ },
+ "missing_evidence": {
+  "category": "no_rule_stated",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "key": "C06241",
+ "include": false,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "requirement_extraction"
+ },
+ "criterion2_evaluation": {
+  "value": "none"
+ },
+ "label_meaning": {
+  "axes": [
+   "none"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "none"
+  ]
+ },
+ "missing_evidence": {
+  "category": "no_rule_stated",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "key": "C05737",
+ "include": true,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "matching_or_ranking"
+ },
+ "criterion2_evaluation": {
+  "value": "benchmark"
+ },
+ "label_meaning": {
+  "axes": [
+   "iii_written_qualification_judgment",
+   "vi_post_hire_outcome"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "iii_written_qualification_judgment",
+   "vi_post_hire_outcome",
+   "perturbation_audit"
+  ]
+ },
+ "missing_evidence": {
+  "category": "no_rule_stated",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

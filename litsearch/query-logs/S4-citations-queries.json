@@ -1,0 +1,314 @@
+[
+ {
+  "query": "cites:Natural Language Processing for Human Resources: A Survey",
+  "n_returned": 20,
+  "n_kept": 13,
+  "run_at_utc": "2026-12-05T05:31:50Z"
+ },
+ {
+  "query": "ref:Natural Language Processing for Human Resources: A Survey",
+  "n_returned": 179,
+  "n_kept": 28,
+  "run_at_utc": "2026-12-05T05:31:50Z"
+ },
+ {
+  "query": "cites:Mapping the use of large language models in hiring decisions: a scoping review",
+  "n_returned": 9,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:50Z"
+ },
+ {
+  "query": "ref:Mapping the use of large language models in hiring decisions: a scoping review",
+  "n_returned": 30,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:51Z"
+ },
+ {
+  "query": "cites:A challenge-based survey of e-recruitment recommendation systems",
+  "n_returned": 71,
+  "n_kept": 44,
+  "run_at_utc": "2026-12-05T05:31:51Z"
+ },
+ {
+  "query": "ref:A challenge-based survey of e-recruitment recommendation systems",
+  "n_returned": 186,
+  "n_kept": 13,
+  "run_at_utc": "2026-12-05T05:32:05Z"
+ },
+ {
+  "query": "cites:A Comprehensive Survey of Artificial Intelligence Techniques for Talent Analytics",
+  "n_returned": 109,
+  "n_kept": 54,
+  "run_at_utc": "2026-12-05T05:32:09Z"
+ },
+ {
+  "query": "ref:A Comprehensive Survey of Artificial Intelligence Techniques for Talent Analytics",
+  "n_returned": 401,
+  "n_kept": 41,
+  "run_at_utc": "2026-12-05T05:32:23Z"
+ },
+ {
+  "query": "cites:Fairness and Bias in Algorithmic Hiring: A Multidisciplinary Survey",
+  "n_returned": 178,
+  "n_kept": 91,
+  "run_at_utc": "2026-12-05T05:32:28Z"
+ },
+ {
+  "query": "ref:Fairness and Bias in Algorithmic Hiring: A Multidisciplinary Survey",
+  "n_returned": 105,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:32:42Z"
+ },
+ {
+  "query": "cites:From Matching Models to Recruiting Agents: A Systematized Narrative Review of AI Recruitment Systems, Evaluation, and Governance",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:32:46Z"
+ },
+ {
+  "query": "ref:From Matching Models to Recruiting Agents: A Systematized Narrative Review of AI Recruitment Systems, Evaluation, and Governance",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:32:50Z"
+ },
+ {
+  "query": "cites:CONFIT: Improving Resume-Job Matching using Data Augmentation and Contrastive Learning",
+  "n_returned": 19,
+  "n_kept": 11,
+  "run_at_utc": "2026-12-05T05:32:53Z"
+ },
+ {
+  "query": "ref:CONFIT: Improving Resume-Job Matching using Data Augmentation and Contrastive Learning",
+  "n_returned": 65,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:32:57Z"
+ },
+ {
+  "query": "cites:CONFIT V2: Improving Resume-Job Matching using Hypothetical Resume Embedding and Runner-Up Hard-Negative Mining",
+  "n_returned": 18,
+  "n_kept": 14,
+  "run_at_utc": "2026-12-05T05:33:01Z"
+ },
+ {
+  "query": "ref:CONFIT V2: Improving Resume-Job Matching using Hypothetical Resume Embedding and Runner-Up Hard-Negative Mining",
+  "n_returned": 60,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:33:05Z"
+ },
+ {
+  "query": "cites:ConFit v3: Improving Resume-Job Matching with LLM-based Re-Ranking",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:33:09Z"
+ },
+ {
+  "query": "ref:ConFit v3: Improving Resume-Job Matching with LLM-based Re-Ranking",
+  "n_returned": 50,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:33:23Z"
+ },
+ {
+  "query": "cites:SKILLSPAN: Hard and Soft Skill Extraction from English Job Postings",
+  "n_returned": 128,
+  "n_kept": 88,
+  "run_at_utc": "2026-12-05T05:33:27Z"
+ },
+ {
+  "query": "ref:SKILLSPAN: Hard and Soft Skill Extraction from English Job Postings",
+  "n_returned": 93,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:33:31Z"
+ },
+ {
+  "query": "cites:Efficient Text Encoders for Labor Market Analysis",
+  "n_returned": 10,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:33:35Z"
+ },
+ {
+  "query": "ref:Efficient Text Encoders for Labor Market Analysis",
+  "n_returned": 37,
+  "n_kept": 6,
+  "run_at_utc": "2026-12-05T05:33:39Z"
+ },
+ {
+  "query": "cites:Competence-Level Prediction and Resume & Job Description Matching Using Context-Aware Transformer Models",
+  "n_returned": 38,
+  "n_kept": 27,
+  "run_at_utc": "2026-12-05T05:33:43Z"
+ },
+ {
+  "query": "ref:Competence-Level Prediction and Resume & Job Description Matching Using Context-Aware Transformer Models",
+  "n_returned": 10,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:33:46Z"
+ },
+ {
+  "query": "cites:Building Interpretable Feature Representations for Resume-Vacancy Matching by Distilling Production LLM Signals",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:33:50Z"
+ },
+ {
+  "query": "ref:Building Interpretable Feature Representations for Resume-Vacancy Matching by Distilling Production LLM Signals",
+  "n_returned": 25,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:33:54Z"
+ },
+ {
+  "query": "cites:E-AVI: Evidence-Grounded Multimodal Assessment for Automated Video Interviews",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:33:58Z"
+ },
+ {
+  "query": "ref:E-AVI: Evidence-Grounded Multimodal Assessment for Automated Video Interviews",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:34:12Z"
+ },
+ {
+  "query": "cites:RECRUITVIEW: A Multimodal Dataset for Predicting Personality and Interview Performance for Human Resources Applications",
+  "n_returned": 2,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:34:15Z"
+ },
+ {
+  "query": "ref:RECRUITVIEW: A Multimodal Dataset for Predicting Personality and Interview Performance for Human Resources Applications",
+  "n_returned": 41,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:34:19Z"
+ },
+ {
+  "query": "cites:InterviewBench: Benchmarking Large Language Models as Interviewers",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:34:23Z"
+ },
+ {
+  "query": "ref:InterviewBench: Benchmarking Large Language Models as Interviewers",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:34:27Z"
+ },
+ {
+  "query": "cites:Voice AI in Firms: A Natural Field Experiment on Automated Job Interviews",
+  "n_returned": 8,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:34:31Z"
+ },
+ {
+  "query": "ref:Voice AI in Firms: A Natural Field Experiment on Automated Job Interviews",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:34:34Z"
+ },
+ {
+  "query": "cites:Better Together: Quantifying the Benefits of AI-Assisted Recruitment",
+  "n_returned": 4,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:34:38Z"
+ },
+ {
+  "query": "ref:Better Together: Quantifying the Benefits of AI-Assisted Recruitment",
+  "n_returned": 41,
+  "n_kept": 11,
+  "run_at_utc": "2026-12-05T05:34:42Z"
+ },
+ {
+  "query": "cites:Zara: An LLM-based Candidate Interview Feedback System",
+  "n_returned": 2,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:34:46Z"
+ },
+ {
+  "query": "ref:Zara: An LLM-based Candidate Interview Feedback System",
+  "n_returned": 9,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:35:00Z"
+ },
+ {
+  "query": "cites:Human and LLM-Based Resume Matching: An Observational Study",
+  "n_returned": 25,
+  "n_kept": 22,
+  "run_at_utc": "2026-12-05T05:35:03Z"
+ },
+ {
+  "query": "ref:Human and LLM-Based Resume Matching: An Observational Study",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:35:17Z"
+ },
+ {
+  "query": "cites:Invisible Filters: Cultural Bias in Hiring Evaluations Using Large Language Models",
+  "n_returned": 13,
+  "n_kept": 7,
+  "run_at_utc": "2026-12-05T05:35:21Z"
+ },
+ {
+  "query": "ref:Invisible Filters: Cultural Bias in Hiring Evaluations Using Large Language Models",
+  "n_returned": 58,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:35:35Z"
+ },
+ {
+  "query": "cites:JobFair: A Framework for Benchmarking Gender Hiring Bias in Large Language Models",
+  "n_returned": 46,
+  "n_kept": 22,
+  "run_at_utc": "2026-12-05T05:35:39Z"
+ },
+ {
+  "query": "ref:JobFair: A Framework for Benchmarking Gender Hiring Bias in Large Language Models",
+  "n_returned": 34,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:35:43Z"
+ },
+ {
+  "query": "cites:Gender and Positional Biases in LLM-Based Hiring Decisions: Evidence from Comparative CV/Resume Evaluations",
+  "n_returned": 19,
+  "n_kept": 8,
+  "run_at_utc": "2026-12-05T05:35:47Z"
+ },
+ {
+  "query": "ref:Gender and Positional Biases in LLM-Based Hiring Decisions: Evidence from Comparative CV/Resume Evaluations",
+  "n_returned": 24,
+  "n_kept": 11,
+  "run_at_utc": "2026-12-05T05:36:01Z"
+ },
+ {
+  "query": "cites:Prompt Injection in Automated Resume Screening with Large Language Models",
+  "n_returned": 2,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:36:04Z"
+ },
+ {
+  "query": "ref:Prompt Injection in Automated Resume Screening with Large Language Models",
+  "n_returned": 18,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:36:18Z"
+ },
+ {
+  "query": "cites:Evaluating the Promise and Pitfalls of LLMs in Hiring Decisions",
+  "n_returned": 15,
+  "n_kept": 6,
+  "run_at_utc": "2026-12-05T05:36:22Z"
+ },
+ {
+  "query": "ref:Evaluating the Promise and Pitfalls of LLMs in Hiring Decisions",
+  "n_returned": 33,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:36:26Z"
+ },
+ {
+  "query": "cites:Measuring Validity in LLM-based Resume Screening",
+  "n_returned": 6,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:36:30Z"
+ },
+ {
+  "query": "ref:Measuring Validity in LLM-based Resume Screening",
+  "n_returned": 84,
+  "n_kept": 17,
+  "run_at_utc": "2026-12-05T05:36:34Z"
+ }
+]

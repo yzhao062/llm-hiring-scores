@@ -1,0 +1,30 @@
+{
+ "key": "C06394",
+ "include": false,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "other"
+ },
+ "criterion2_evaluation": {
+  "value": "user_study"
+ },
+ "label_meaning": {
+  "axes": [
+   "i_source_grounding",
+   "iii_written_qualification_judgment"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "i_source_grounding",
+   "iii_written_qualification_judgment"
+  ]
+ },
+ "missing_evidence": {
+  "category": "no_rule_stated",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "yes"
+ }
+}

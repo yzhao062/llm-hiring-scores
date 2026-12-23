@@ -1,0 +1,28 @@
+{
+ "key": "K03",
+ "include": true,
+ "criterion1_system": {
+  "value": "transformer_nlp",
+  "task": "requirement_extraction"
+ },
+ "criterion2_evaluation": {
+  "value": "benchmark"
+ },
+ "label_meaning": {
+  "axes": [
+   "job_side_annotation"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "job_side_annotation"
+  ]
+ },
+ "missing_evidence": {
+  "category": "not_applicable",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "yes"
+ }
+}

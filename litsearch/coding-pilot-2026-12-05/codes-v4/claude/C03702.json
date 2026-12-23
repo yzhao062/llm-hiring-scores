@@ -1,0 +1,28 @@
+{
+ "key": "C03702",
+ "include": false,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "other"
+ },
+ "criterion2_evaluation": {
+  "value": "none"
+ },
+ "label_meaning": {
+  "axes": [
+   "v_organizational_decision"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "v_organizational_decision"
+  ]
+ },
+ "missing_evidence": {
+  "category": "not_applicable",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "key": "C04930",
+ "include": false,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "other"
+ },
+ "criterion2_evaluation": {
+  "value": "benchmark"
+ },
+ "label_meaning": {
+  "axes": [
+   "iii_written_qualification_judgment"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "iii_written_qualification_judgment"
+  ]
+ },
+ "missing_evidence": {
+  "category": "not_applicable",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

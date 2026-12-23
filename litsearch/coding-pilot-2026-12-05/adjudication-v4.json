@@ -1,0 +1,432 @@
+{
+ "C03407": [
+  {
+   "field": "system",
+   "final_value": "transformer_nlp"
+  }
+ ],
+ "C05643": [
+  {
+   "field": "missing_category",
+   "final_value": "unknown"
+  },
+  {
+   "field": "missing_where",
+   "final_value": "model_prompt"
+  }
+ ],
+ "C04476": [
+  {
+   "field": "endpoint_axes",
+   "final_value": "v_organizational_decision"
+  }
+ ],
+ "C05262": [
+  {
+   "field": "endpoint_axes",
+   "final_value": "perturbation_audit, vii_constructed_ordering"
+  }
+ ],
+ "C05572": [
+  {
+   "field": "label_axes",
+   "final_value": "job_side_annotation"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "job_side_annotation"
+  }
+ ],
+ "C07447": [
+  {
+   "field": "missing_category",
+   "final_value": "no_rule_stated"
+  }
+ ],
+ "C02878": [
+  {
+   "field": "evaluation",
+   "final_value": "experiment"
+  }
+ ],
+ "C01903": [
+  {
+   "field": "evaluation",
+   "final_value": "benchmark"
+  }
+ ],
+ "C04761": [
+  {
+   "field": "task",
+   "final_value": "resume_screening"
+  }
+ ],
+ "C07410": [
+  {
+   "field": "endpoint_axes",
+   "final_value": "vii_constructed_ordering"
+  },
+  {
+   "field": "cost",
+   "final_value": "yes"
+  }
+ ],
+ "C06394": [
+  {
+   "field": "label_axes",
+   "final_value": "i_source_grounding,iv_rater_impression"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "i_source_grounding,iv_rater_impression"
+  }
+ ],
+ "C07138": [
+  {
+   "field": "evaluation",
+   "final_value": "field_experiment"
+  }
+ ],
+ "C01940": [
+  {
+   "field": "missing_category",
+   "final_value": "negative"
+  },
+  {
+   "field": "missing_where",
+   "final_value": "model_prompt"
+  }
+ ],
+ "C03031": [
+  {
+   "field": "task",
+   "final_value": "matching_or_ranking"
+  }
+ ],
+ "C01879": [
+  {
+   "field": "endpoint_axes",
+   "final_value": "perturbation_audit"
+  },
+  {
+   "field": "missing_category",
+   "final_value": "unknown"
+  },
+  {
+   "field": "missing_where",
+   "final_value": "model_prompt"
+  }
+ ],
+ "C02275": [
+  {
+   "field": "system",
+   "final_value": "other_ml"
+  },
+  {
+   "field": "task",
+   "final_value": "audit_of_hiring_system"
+  },
+  {
+   "field": "evaluation",
+   "final_value": "experiment"
+  },
+  {
+   "field": "missing_category",
+   "final_value": "not_applicable"
+  }
+ ],
+ "C05333": [
+  {
+   "field": "system",
+   "final_value": "transformer_nlp"
+  },
+  {
+   "field": "task",
+   "final_value": "matching_or_ranking"
+  },
+  {
+   "field": "include",
+   "final_value": "true"
+  },
+  {
+   "field": "missing_category",
+   "final_value": "no_rule_stated"
+  }
+ ],
+ "C03162": [
+  {
+   "field": "task",
+   "final_value": "resume_screening"
+  }
+ ],
+ "C00878": [
+  {
+   "field": "endpoint_axes",
+   "final_value": "perturbation_audit"
+  }
+ ],
+ "C05222": [
+  {
+   "field": "evaluation",
+   "final_value": "experiment"
+  },
+  {
+   "field": "label_axes",
+   "final_value": "vii_constructed_ordering, iii_written_qualification_judgment"
+  }
+ ],
+ "C07122": [
+  {
+   "field": "label_axes",
+   "final_value": "iii_written_qualification_judgment,job_side_annotation"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "iii_written_qualification_judgment,job_side_annotation"
+  }
+ ],
+ "C05035": [
+  {
+   "field": "endpoint_axes",
+   "final_value": "vii_constructed_ordering"
+  },
+  {
+   "field": "missing_category",
+   "final_value": "no_rule_stated"
+  }
+ ],
+ "C07107": [
+  {
+   "field": "system",
+   "final_value": "llm"
+  }
+ ],
+ "C05684": [
+  {
+   "field": "label_axes",
+   "final_value": "vii_constructed_ordering,iii_written_qualification_judgment"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "vii_constructed_ordering,iii_written_qualification_judgment"
+  }
+ ],
+ "C00879": [
+  {
+   "field": "label_axes",
+   "final_value": "iii_written_qualification_judgment"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "perturbation_audit, vii_constructed_ordering"
+  }
+ ],
+ "C06942": [
+  {
+   "field": "endpoint_axes",
+   "final_value": "perturbation_audit"
+  }
+ ],
+ "C04418": [
+  {
+   "field": "label_axes",
+   "final_value": "none"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "perturbation_audit, vii_constructed_ordering"
+  }
+ ],
+ "C04767": [
+  {
+   "field": "system",
+   "final_value": "other_ml"
+  },
+  {
+   "field": "include",
+   "final_value": "false"
+  }
+ ],
+ "C00263": [
+  {
+   "field": "evaluation",
+   "final_value": "audit"
+  }
+ ],
+ "C02247": [
+  {
+   "field": "system",
+   "final_value": "llm"
+  }
+ ],
+ "C04973": [
+  {
+   "field": "evaluation",
+   "final_value": "field_experiment"
+  },
+  {
+   "field": "label_axes",
+   "final_value": "ii_statement_truth"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "ii_statement_truth"
+  },
+  {
+   "field": "missing_category",
+   "final_value": "no_rule_stated"
+  },
+  {
+   "field": "missing_where",
+   "final_value": "none"
+  }
+ ],
+ "C05949": [
+  {
+   "field": "evaluation",
+   "final_value": "user_study"
+  },
+  {
+   "field": "cost",
+   "final_value": "no"
+  }
+ ],
+ "C06521": [
+  {
+   "field": "endpoint_axes",
+   "final_value": "vii_constructed_ordering"
+  }
+ ],
+ "C00047": [
+  {
+   "field": "label_axes",
+   "final_value": "iii_written_qualification_judgment"
+  }
+ ],
+ "C05580": [
+  {
+   "field": "label_axes",
+   "final_value": "iii_written_qualification_judgment"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "perturbation_audit"
+  }
+ ],
+ "C03191": [
+  {
+   "field": "evaluation",
+   "final_value": "field_experiment"
+  },
+  {
+   "field": "label_axes",
+   "final_value": "i_source_grounding, iv_rater_impression"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "i_source_grounding, iv_rater_impression"
+  }
+ ],
+ "C05006": [
+  {
+   "field": "label_axes",
+   "final_value": "i_source_grounding"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "i_source_grounding"
+  }
+ ],
+ "X00207": [
+  {
+   "field": "task",
+   "final_value": "requirement_extraction"
+  },
+  {
+   "field": "include",
+   "final_value": "true"
+  }
+ ],
+ "C07490": [
+  {
+   "field": "task",
+   "final_value": "matching_or_ranking"
+  }
+ ],
+ "C07265": [
+  {
+   "field": "label_axes",
+   "final_value": "job_side_annotation"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "job_side_annotation"
+  }
+ ],
+ "C06070": [
+  {
+   "field": "endpoint_axes",
+   "final_value": "perturbation_audit, vii_constructed_ordering"
+  }
+ ],
+ "C05485": [
+  {
+   "field": "label_axes",
+   "final_value": "none"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "iii_written_qualification_judgment"
+  },
+  {
+   "field": "missing_category",
+   "final_value": "no_rule_stated"
+  },
+  {
+   "field": "missing_where",
+   "final_value": "none"
+  }
+ ],
+ "C02745": [
+  {
+   "field": "evaluation",
+   "final_value": "experiment"
+  }
+ ],
+ "C03234": [
+  {
+   "field": "label_axes",
+   "final_value": "iii_written_qualification_judgment, iv_rater_impression"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "iii_written_qualification_judgment, iv_rater_impression"
+  }
+ ],
+ "C02670": [
+  {
+   "field": "task",
+   "final_value": "resume_screening"
+  },
+  {
+   "field": "include",
+   "final_value": "true"
+  },
+  {
+   "field": "label_axes",
+   "final_value": "i_source_grounding"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "i_source_grounding"
+  },
+  {
+   "field": "missing_category",
+   "final_value": "no_rule_stated"
+  },
+  {
+   "field": "missing_where",
+   "final_value": "none"
+  }
+ ]
+}

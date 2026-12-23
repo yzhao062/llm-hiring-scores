@@ -1,0 +1,28 @@
+{
+ "key": "C04519",
+ "include": true,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "requirement_extraction"
+ },
+ "criterion2_evaluation": {
+  "value": "benchmark"
+ },
+ "label_meaning": {
+  "axes": [
+   "job_side_annotation"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "job_side_annotation"
+  ]
+ },
+ "missing_evidence": {
+  "category": "not_applicable",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

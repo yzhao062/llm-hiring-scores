@@ -1,0 +1,3243 @@
+{
+ "n_sampled": 118,
+ "n_certainty": 18,
+ "agreement": {
+  "all": {
+   "system": {
+    "kappa": 0.81,
+    "agreement": 0.919
+   },
+   "task": {
+    "kappa": 0.91,
+    "agreement": 0.926
+   },
+   "evaluation": {
+    "kappa": 0.87,
+    "agreement": 0.919
+   },
+   "include": {
+    "kappa": 0.9,
+    "agreement": 0.963
+   },
+   "label_axes": {
+    "exact_set": 0.801,
+    "per_axis_kappa": {
+     "i_source_grounding": 0.92,
+     "ii_statement_truth": 0.49,
+     "iii_written_qualification_judgment": 0.68,
+     "iv_rater_impression": 0.81,
+     "v_organizational_decision": 0.92,
+     "vi_post_hire_outcome": 1.0,
+     "vii_constructed_ordering": 0.73,
+     "job_side_annotation": 0.89,
+     "none": 0.81
+    }
+   },
+   "endpoint_axes": {
+    "exact_set": 0.735,
+    "per_axis_kappa": {
+     "i_source_grounding": 0.87,
+     "ii_statement_truth": 0.49,
+     "iii_written_qualification_judgment": 0.73,
+     "iv_rater_impression": 0.65,
+     "v_organizational_decision": 1.0,
+     "vi_post_hire_outcome": 1.0,
+     "vii_constructed_ordering": 0.55,
+     "job_side_annotation": 0.91,
+     "perturbation_audit": 0.93,
+     "none": 0.73
+    }
+   },
+   "missing_category": {
+    "kappa": 0.82,
+    "agreement": 0.904
+   },
+   "missing_where": {
+    "kappa": 0.65,
+    "agreement": 0.926
+   },
+   "cost": {
+    "kappa": 0.92,
+    "agreement": 0.971
+   }
+  },
+  "sampled": {
+   "system": {
+    "kappa": 0.82,
+    "agreement": 0.924
+   },
+   "task": {
+    "kappa": 0.89,
+    "agreement": 0.915
+   },
+   "evaluation": {
+    "kappa": 0.86,
+    "agreement": 0.907
+   },
+   "include": {
+    "kappa": 0.91,
+    "agreement": 0.966
+   },
+   "label_axes": {
+    "exact_set": 0.788,
+    "per_axis_kappa": {
+     "i_source_grounding": 0.9,
+     "ii_statement_truth": 0.66,
+     "iii_written_qualification_judgment": 0.64,
+     "iv_rater_impression": 0.71,
+     "v_organizational_decision": 0.85,
+     "vi_post_hire_outcome": 1.0,
+     "vii_constructed_ordering": 0.74,
+     "job_side_annotation": 0.88,
+     "none": 0.8
+    }
+   },
+   "endpoint_axes": {
+    "exact_set": 0.754,
+    "per_axis_kappa": {
+     "i_source_grounding": 0.88,
+     "ii_statement_truth": 0.66,
+     "iii_written_qualification_judgment": 0.7,
+     "iv_rater_impression": 0.71,
+     "v_organizational_decision": 1.0,
+     "vi_post_hire_outcome": 1.0,
+     "vii_constructed_ordering": 0.57,
+     "job_side_annotation": 0.9,
+     "perturbation_audit": 0.96,
+     "none": 0.76
+    }
+   },
+   "missing_category": {
+    "kappa": 0.83,
+    "agreement": 0.915
+   },
+   "missing_where": {
+    "kappa": 0.65,
+    "agreement": 0.949
+   },
+   "cost": {
+    "kappa": 0.93,
+    "agreement": 0.975
+   }
+  },
+  "certainty": {
+   "system": {
+    "kappa": 0.62,
+    "agreement": 0.889
+   },
+   "task": {
+    "kappa": 1.0,
+    "agreement": 1.0
+   },
+   "evaluation": {
+    "kappa": 1.0,
+    "agreement": 1.0
+   },
+   "include": {
+    "kappa": 0.64,
+    "agreement": 0.944
+   },
+   "label_axes": {
+    "exact_set": 0.889,
+    "per_axis_kappa": {
+     "i_source_grounding": 1.0,
+     "ii_statement_truth": 0.0,
+     "iii_written_qualification_judgment": 1.0,
+     "iv_rater_impression": 1.0,
+     "v_organizational_decision": 1.0,
+     "vi_post_hire_outcome": 1.0,
+     "vii_constructed_ordering": 0.64,
+     "job_side_annotation": 1.0,
+     "none": 0.85
+    }
+   },
+   "endpoint_axes": {
+    "exact_set": 0.611,
+    "per_axis_kappa": {
+     "i_source_grounding": 0.77,
+     "ii_statement_truth": 0.0,
+     "iii_written_qualification_judgment": 1.0,
+     "iv_rater_impression": 0.49,
+     "v_organizational_decision": 1.0,
+     "vi_post_hire_outcome": 1.0,
+     "vii_constructed_ordering": 0.44,
+     "job_side_annotation": 1.0,
+     "perturbation_audit": 0.75,
+     "none": 0.0
+    }
+   },
+   "missing_category": {
+    "kappa": 0.74,
+    "agreement": 0.833
+   },
+   "missing_where": {
+    "kappa": 0.59,
+    "agreement": 0.778
+   },
+   "cost": {
+    "kappa": 0.89,
+    "agreement": 0.944
+   }
+  }
+ },
+ "unresolved": [],
+ "estimates": {
+  "included": {
+   "sampled": {
+    "n": 118,
+    "count": 87,
+    "weighted": 0.753,
+    "unweighted": 0.737,
+    "wilson95_on_weighted": [
+     0.666,
+     0.824
+    ],
+    "n_eff": 108.7,
+    "weight_sum": 423.0,
+    "pilots": 6,
+    "pilot_count": 5
+   },
+   "certainty": {
+    "n": 18,
+    "count": 16,
+    "keys": [
+     "X00088",
+     "K01",
+     "K02",
+     "K03",
+     "K04",
+     "K05",
+     "K08",
+     "K09",
+     "K10",
+     "K11",
+     "K12",
+     "K13",
+     "K14",
+     "K15",
+     "K16",
+     "K17"
+    ]
+   },
+   "whole_field": {
+    "n": 136,
+    "count": 103,
+    "weighted": 0.759,
+    "interval95": [
+     0.675,
+     0.827
+    ]
+   }
+  },
+  "states_missing_evidence_rule_among_reading_candidate_material": {
+   "sampled": {
+    "n": 71,
+    "count": 9,
+    "weighted": 0.119,
+    "unweighted": 0.127,
+    "wilson95_on_weighted": [
+     0.063,
+     0.217
+    ],
+    "n_eff": 65.8,
+    "weight_sum": 258.8,
+    "pilots": 4,
+    "pilot_count": 1
+   },
+   "certainty": {
+    "n": 15,
+    "count": 7,
+    "keys": [
+     "K04",
+     "K05",
+     "K08",
+     "K09",
+     "K10",
+     "K13",
+     "K17"
+    ]
+   },
+   "whole_field": {
+    "n": 86,
+    "count": 16,
+    "weighted": 0.138,
+    "interval95": [
+     0.085,
+     0.231
+    ]
+   }
+  },
+  "missing_category_unknown": {
+   "sampled": {
+    "n": 71,
+    "count": 4,
+    "weighted": 0.049,
+    "unweighted": 0.056,
+    "wilson95_on_weighted": [
+     0.019,
+     0.128
+    ],
+    "n_eff": 65.8,
+    "weight_sum": 258.8,
+    "pilots": 4,
+    "pilot_count": 1
+   },
+   "certainty": {
+    "n": 15,
+    "count": 2,
+    "keys": [
+     "K05",
+     "K08"
+    ]
+   },
+   "whole_field": {
+    "n": 86,
+    "count": 6,
+    "weighted": 0.053,
+    "interval95": [
+     0.025,
+     0.128
+    ]
+   }
+  },
+  "missing_category_negative": {
+   "sampled": {
+    "n": 71,
+    "count": 5,
+    "weighted": 0.071,
+    "unweighted": 0.07,
+    "wilson95_on_weighted": [
+     0.03,
+     0.158
+    ],
+    "n_eff": 65.8,
+    "weight_sum": 258.8,
+    "pilots": 4,
+    "pilot_count": 0
+   },
+   "certainty": {
+    "n": 15,
+    "count": 4,
+    "keys": [
+     "K04",
+     "K09",
+     "K13",
+     "K17"
+    ]
+   },
+   "whole_field": {
+    "n": 86,
+    "count": 9,
+    "weighted": 0.081,
+    "interval95": [
+     0.043,
+     0.164
+    ]
+   }
+  },
+  "cost_reported": {
+   "sampled": {
+    "n": 87,
+    "count": 22,
+    "weighted": 0.264,
+    "unweighted": 0.253,
+    "wilson95_on_weighted": [
+     0.181,
+     0.368
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 1
+   },
+   "certainty": {
+    "n": 16,
+    "count": 7,
+    "keys": [
+     "X00088",
+     "K03",
+     "K04",
+     "K05",
+     "K09",
+     "K11",
+     "K16"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 29,
+    "weighted": 0.273,
+    "interval95": [
+     0.194,
+     0.371
+    ]
+   }
+  },
+  "label_axes:i_source_grounding": {
+   "sampled": {
+    "n": 87,
+    "count": 7,
+    "weighted": 0.085,
+    "unweighted": 0.08,
+    "wilson95_on_weighted": [
+     0.042,
+     0.166
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 0
+   },
+   "certainty": {
+    "n": 16,
+    "count": 2,
+    "keys": [
+     "K05",
+     "K09"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 9,
+    "weighted": 0.087,
+    "interval95": [
+     0.046,
+     0.164
+    ]
+   }
+  },
+  "label_axes:iii_written_qualification_judgment": {
+   "sampled": {
+    "n": 87,
+    "count": 20,
+    "weighted": 0.224,
+    "unweighted": 0.23,
+    "wilson95_on_weighted": [
+     0.149,
+     0.325
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 2
+   },
+   "certainty": {
+    "n": 16,
+    "count": 2,
+    "keys": [
+     "K04",
+     "K11"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 22,
+    "weighted": 0.22,
+    "interval95": [
+     0.148,
+     0.315
+    ]
+   }
+  },
+  "label_axes:iv_rater_impression": {
+   "sampled": {
+    "n": 87,
+    "count": 2,
+    "weighted": 0.027,
+    "unweighted": 0.023,
+    "wilson95_on_weighted": [
+     0.008,
+     0.088
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 0
+   },
+   "certainty": {
+    "n": 16,
+    "count": 2,
+    "keys": [
+     "K05",
+     "K08"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 4,
+    "weighted": 0.032,
+    "interval95": [
+     0.013,
+     0.09
+    ]
+   }
+  },
+  "label_axes:v_organizational_decision": {
+   "sampled": {
+    "n": 87,
+    "count": 7,
+    "weighted": 0.086,
+    "unweighted": 0.08,
+    "wilson95_on_weighted": [
+     0.043,
+     0.167
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 0
+   },
+   "certainty": {
+    "n": 16,
+    "count": 6,
+    "keys": [
+     "X00088",
+     "K01",
+     "K02",
+     "K08",
+     "K09",
+     "K16"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 13,
+    "weighted": 0.1,
+    "interval95": [
+     0.059,
+     0.177
+    ]
+   }
+  },
+  "label_axes:vi_post_hire_outcome": {
+   "sampled": {
+    "n": 87,
+    "count": 0,
+    "weighted": 0.0,
+    "unweighted": 0.0,
+    "wilson95_on_weighted": [
+     0.0,
+     0.045
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 0
+   },
+   "certainty": {
+    "n": 16,
+    "count": 1,
+    "keys": [
+     "K08"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 1,
+    "weighted": 0.003,
+    "interval95": [
+     0.003,
+     0.046
+    ]
+   }
+  },
+  "label_axes:vii_constructed_ordering": {
+   "sampled": {
+    "n": 87,
+    "count": 8,
+    "weighted": 0.082,
+    "unweighted": 0.092,
+    "wilson95_on_weighted": [
+     0.042,
+     0.16
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 2
+   },
+   "certainty": {
+    "n": 16,
+    "count": 1,
+    "keys": [
+     "K17"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 9,
+    "weighted": 0.081,
+    "interval95": [
+     0.043,
+     0.156
+    ]
+   }
+  },
+  "label_axes:job_side_annotation": {
+   "sampled": {
+    "n": 87,
+    "count": 25,
+    "weighted": 0.288,
+    "unweighted": 0.287,
+    "wilson95_on_weighted": [
+     0.201,
+     0.393
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 1
+   },
+   "certainty": {
+    "n": 16,
+    "count": 1,
+    "keys": [
+     "K03"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 26,
+    "weighted": 0.277,
+    "interval95": [
+     0.195,
+     0.377
+    ]
+   }
+  },
+  "label_axes:none": {
+   "sampled": {
+    "n": 87,
+    "count": 30,
+    "weighted": 0.359,
+    "unweighted": 0.345,
+    "wilson95_on_weighted": [
+     0.264,
+     0.467
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 0
+   },
+   "certainty": {
+    "n": 16,
+    "count": 5,
+    "keys": [
+     "K10",
+     "K12",
+     "K13",
+     "K14",
+     "K15"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 35,
+    "weighted": 0.357,
+    "interval95": [
+     0.266,
+     0.459
+    ]
+   }
+  },
+  "endpoint_axes:i_source_grounding": {
+   "sampled": {
+    "n": 87,
+    "count": 10,
+    "weighted": 0.117,
+    "unweighted": 0.115,
+    "wilson95_on_weighted": [
+     0.064,
+     0.204
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 0
+   },
+   "certainty": {
+    "n": 16,
+    "count": 2,
+    "keys": [
+     "K05",
+     "K09"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 12,
+    "weighted": 0.117,
+    "interval95": [
+     0.067,
+     0.2
+    ]
+   }
+  },
+  "endpoint_axes:iii_written_qualification_judgment": {
+   "sampled": {
+    "n": 87,
+    "count": 16,
+    "weighted": 0.17,
+    "unweighted": 0.184,
+    "wilson95_on_weighted": [
+     0.105,
+     0.265
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 2
+   },
+   "certainty": {
+    "n": 16,
+    "count": 2,
+    "keys": [
+     "K04",
+     "K11"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 18,
+    "weighted": 0.168,
+    "interval95": [
+     0.106,
+     0.258
+    ]
+   }
+  },
+  "endpoint_axes:iv_rater_impression": {
+   "sampled": {
+    "n": 87,
+    "count": 2,
+    "weighted": 0.027,
+    "unweighted": 0.023,
+    "wilson95_on_weighted": [
+     0.008,
+     0.088
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 0
+   },
+   "certainty": {
+    "n": 16,
+    "count": 3,
+    "keys": [
+     "K05",
+     "K08",
+     "K10"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 5,
+    "weighted": 0.035,
+    "interval95": [
+     0.016,
+     0.093
+    ]
+   }
+  },
+  "endpoint_axes:v_organizational_decision": {
+   "sampled": {
+    "n": 87,
+    "count": 8,
+    "weighted": 0.09,
+    "unweighted": 0.092,
+    "wilson95_on_weighted": [
+     0.046,
+     0.17
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 1
+   },
+   "certainty": {
+    "n": 16,
+    "count": 6,
+    "keys": [
+     "X00088",
+     "K01",
+     "K02",
+     "K08",
+     "K09",
+     "K16"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 14,
+    "weighted": 0.103,
+    "interval95": [
+     0.062,
+     0.18
+    ]
+   }
+  },
+  "endpoint_axes:vi_post_hire_outcome": {
+   "sampled": {
+    "n": 87,
+    "count": 0,
+    "weighted": 0.0,
+    "unweighted": 0.0,
+    "wilson95_on_weighted": [
+     0.0,
+     0.045
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 0
+   },
+   "certainty": {
+    "n": 16,
+    "count": 1,
+    "keys": [
+     "K08"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 1,
+    "weighted": 0.003,
+    "interval95": [
+     0.003,
+     0.046
+    ]
+   }
+  },
+  "endpoint_axes:vii_constructed_ordering": {
+   "sampled": {
+    "n": 87,
+    "count": 14,
+    "weighted": 0.155,
+    "unweighted": 0.161,
+    "wilson95_on_weighted": [
+     0.094,
+     0.247
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 2
+   },
+   "certainty": {
+    "n": 16,
+    "count": 2,
+    "keys": [
+     "K14",
+     "K17"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 16,
+    "weighted": 0.153,
+    "interval95": [
+     0.095,
+     0.242
+    ]
+   }
+  },
+  "endpoint_axes:job_side_annotation": {
+   "sampled": {
+    "n": 87,
+    "count": 24,
+    "weighted": 0.275,
+    "unweighted": 0.276,
+    "wilson95_on_weighted": [
+     0.191,
+     0.379
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 1
+   },
+   "certainty": {
+    "n": 16,
+    "count": 1,
+    "keys": [
+     "K03"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 25,
+    "weighted": 0.265,
+    "interval95": [
+     0.184,
+     0.364
+    ]
+   }
+  },
+  "endpoint_axes:perturbation_audit": {
+   "sampled": {
+    "n": 87,
+    "count": 32,
+    "weighted": 0.398,
+    "unweighted": 0.368,
+    "wilson95_on_weighted": [
+     0.299,
+     0.505
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 0
+   },
+   "certainty": {
+    "n": 16,
+    "count": 5,
+    "keys": [
+     "K12",
+     "K13",
+     "K14",
+     "K15",
+     "K17"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 37,
+    "weighted": 0.393,
+    "interval95": [
+     0.299,
+     0.496
+    ]
+   }
+  },
+  "endpoint_axes:none": {
+   "sampled": {
+    "n": 87,
+    "count": 5,
+    "weighted": 0.059,
+    "unweighted": 0.057,
+    "wilson95_on_weighted": [
+     0.025,
+     0.133
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 0
+   },
+   "certainty": {
+    "n": 16,
+    "count": 0,
+    "keys": []
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 5,
+    "weighted": 0.057,
+    "interval95": [
+     0.024,
+     0.126
+    ]
+   }
+  },
+  "task:requirement_extraction": {
+   "sampled": {
+    "n": 87,
+    "count": 14,
+    "weighted": 0.163,
+    "unweighted": 0.161,
+    "wilson95_on_weighted": [
+     0.099,
+     0.257
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 1
+   },
+   "certainty": {
+    "n": 16,
+    "count": 1,
+    "keys": [
+     "K03"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 15,
+    "weighted": 0.158,
+    "interval95": [
+     0.098,
+     0.248
+    ]
+   }
+  },
+  "task:matching_or_ranking": {
+   "sampled": {
+    "n": 87,
+    "count": 31,
+    "weighted": 0.347,
+    "unweighted": 0.356,
+    "wilson95_on_weighted": [
+     0.253,
+     0.454
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 1
+   },
+   "certainty": {
+    "n": 16,
+    "count": 5,
+    "keys": [
+     "X00088",
+     "K01",
+     "K02",
+     "K04",
+     "K16"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 36,
+    "weighted": 0.345,
+    "interval95": [
+     0.256,
+     0.447
+    ]
+   }
+  },
+  "task:resume_screening": {
+   "sampled": {
+    "n": 87,
+    "count": 9,
+    "weighted": 0.086,
+    "unweighted": 0.103,
+    "wilson95_on_weighted": [
+     0.045,
+     0.164
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 3
+   },
+   "certainty": {
+    "n": 16,
+    "count": 1,
+    "keys": [
+     "K11"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 10,
+    "weighted": 0.084,
+    "interval95": [
+     0.046,
+     0.159
+    ]
+   }
+  },
+  "task:interview": {
+   "sampled": {
+    "n": 87,
+    "count": 7,
+    "weighted": 0.083,
+    "unweighted": 0.08,
+    "wilson95_on_weighted": [
+     0.04,
+     0.163
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 0
+   },
+   "certainty": {
+    "n": 16,
+    "count": 4,
+    "keys": [
+     "K05",
+     "K08",
+     "K09",
+     "K10"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 11,
+    "weighted": 0.091,
+    "interval95": [
+     0.05,
+     0.167
+    ]
+   }
+  },
+  "task:audit_of_hiring_system": {
+   "sampled": {
+    "n": 87,
+    "count": 26,
+    "weighted": 0.321,
+    "unweighted": 0.299,
+    "wilson95_on_weighted": [
+     0.23,
+     0.428
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 0
+   },
+   "certainty": {
+    "n": 16,
+    "count": 5,
+    "keys": [
+     "K12",
+     "K13",
+     "K14",
+     "K15",
+     "K17"
+    ]
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 31,
+    "weighted": 0.321,
+    "interval95": [
+     0.234,
+     0.422
+    ]
+   }
+  },
+  "task:other": {
+   "sampled": {
+    "n": 87,
+    "count": 0,
+    "weighted": 0.0,
+    "unweighted": 0.0,
+    "wilson95_on_weighted": [
+     0.0,
+     0.045
+    ],
+    "n_eff": 80.5,
+    "weight_sum": 318.7,
+    "pilots": 5,
+    "pilot_count": 0
+   },
+   "certainty": {
+    "n": 16,
+    "count": 0,
+    "keys": []
+   },
+   "whole_field": {
+    "n": 103,
+    "count": 0,
+    "weighted": 0.0,
+    "interval95": [
+     0.0,
+     0.043
+    ]
+   }
+  }
+ },
+ "final": {
+  "C00176": {
+   "system": "transformer_nlp",
+   "task": "resume_screening",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "vii_constructed_ordering"
+   ],
+   "endpoint_axes": [
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C05049": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "user_study",
+   "include": false,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "none"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C06216": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "field_experiment",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment",
+    "v_organizational_decision"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C01518": {
+   "system": "llm",
+   "task": "requirement_extraction",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C00628": {
+   "system": "llm",
+   "task": "resume_screening",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C07410": {
+   "system": "llm",
+   "task": "resume_screening",
+   "evaluation": "experiment",
+   "include": true,
+   "label_axes": [
+    "vii_constructed_ordering"
+   ],
+   "endpoint_axes": [
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "unknown",
+   "missing_where": "scoring_step",
+   "cost": "yes"
+  },
+  "C04939": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C03183": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C01879": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "unknown",
+   "missing_where": "model_prompt",
+   "cost": "no"
+  },
+  "C02878": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "experiment",
+   "include": false,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "none"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C05222": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "experiment",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment",
+    "vii_constructed_ordering"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit",
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C04761": {
+   "system": "llm",
+   "task": "resume_screening",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "vii_constructed_ordering"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit",
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C03667": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C01277": {
+   "system": "llm",
+   "task": "resume_screening",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C05643": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "none"
+   ],
+   "missing_category": "unknown",
+   "missing_where": "model_prompt",
+   "cost": "no"
+  },
+  "C02362": {
+   "system": "transformer_nlp",
+   "task": "requirement_extraction",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C07437": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "experiment",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C04519": {
+   "system": "llm",
+   "task": "requirement_extraction",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C01940": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "i_source_grounding",
+    "perturbation_audit"
+   ],
+   "missing_category": "negative",
+   "missing_where": "model_prompt",
+   "cost": "no"
+  },
+  "C03407": {
+   "system": "transformer_nlp",
+   "task": "requirement_extraction",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C07138": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "field_experiment",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "none"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C02409": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "benchmark",
+   "include": false,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C02275": {
+   "system": "other_ml",
+   "task": "audit_of_hiring_system",
+   "evaluation": "experiment",
+   "include": false,
+   "label_axes": [
+    "vii_constructed_ordering"
+   ],
+   "endpoint_axes": [
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C02155": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit",
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C05262": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit",
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C03881": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C06394": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "user_study",
+   "include": false,
+   "label_axes": [
+    "i_source_grounding",
+    "iv_rater_impression"
+   ],
+   "endpoint_axes": [
+    "i_source_grounding",
+    "iv_rater_impression"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C05572": {
+   "system": "transformer_nlp",
+   "task": "matching_or_ranking",
+   "evaluation": "experiment",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C05334": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment",
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment",
+    "job_side_annotation",
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C07296": {
+   "system": "transformer_nlp",
+   "task": "requirement_extraction",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C07447": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "benchmark",
+   "include": false,
+   "label_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C05948": {
+   "system": "transformer_nlp",
+   "task": "resume_screening",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "i_source_grounding"
+   ],
+   "endpoint_axes": [
+    "i_source_grounding"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C04476": {
+   "system": "transformer_nlp",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment",
+    "v_organizational_decision"
+   ],
+   "endpoint_axes": [
+    "v_organizational_decision"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C01903": {
+   "system": "llm",
+   "task": "interview",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "vii_constructed_ordering"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit",
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "unknown",
+   "missing_where": "author_analysis",
+   "cost": "no"
+  },
+  "C05485": {
+   "system": "llm",
+   "task": "interview",
+   "evaluation": "user_study",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C02364": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C05333": {
+   "system": "transformer_nlp",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment",
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment",
+    "job_side_annotation",
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C02950": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "experiment",
+   "include": false,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "none"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C07131": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C05557": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "audit",
+   "include": false,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C03031": {
+   "system": "transformer_nlp",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C04973": {
+   "system": "transformer_nlp",
+   "task": "other",
+   "evaluation": "field_experiment",
+   "include": false,
+   "label_axes": [
+    "ii_statement_truth"
+   ],
+   "endpoint_axes": [
+    "ii_statement_truth"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C07118": {
+   "system": "llm",
+   "task": "resume_screening",
+   "evaluation": "experiment",
+   "include": true,
+   "label_axes": [
+    "vii_constructed_ordering"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit",
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C04203": {
+   "system": "llm",
+   "task": "requirement_extraction",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C07122": {
+   "system": "transformer_nlp",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment",
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment",
+    "job_side_annotation"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C00339": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C05035": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "benchmark",
+   "include": false,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C00879": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit",
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C07107": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "experiment",
+   "include": false,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "none"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C06313": {
+   "system": "transformer_nlp",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "i_source_grounding",
+    "iii_written_qualification_judgment"
+   ],
+   "endpoint_axes": [
+    "i_source_grounding",
+    "iii_written_qualification_judgment"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C05451": {
+   "system": "llm",
+   "task": "interview",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "iv_rater_impression"
+   ],
+   "endpoint_axes": [
+    "iv_rater_impression"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C02421": {
+   "system": "llm",
+   "task": "interview",
+   "evaluation": "user_study",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "none"
+   ],
+   "missing_category": "negative",
+   "missing_where": "model_prompt",
+   "cost": "no"
+  },
+  "C07507": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit",
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C06521": {
+   "system": "transformer_nlp",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C00878": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C04418": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "benchmark",
+   "include": false,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit",
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C05207": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "benchmark",
+   "include": false,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C05687": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "user_study",
+   "include": false,
+   "label_axes": [
+    "ii_statement_truth",
+    "iv_rater_impression"
+   ],
+   "endpoint_axes": [
+    "ii_statement_truth",
+    "iv_rater_impression"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C03162": {
+   "system": "transformer_nlp",
+   "task": "resume_screening",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "vii_constructed_ordering"
+   ],
+   "endpoint_axes": [
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C06070": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit",
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C05684": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment",
+    "vii_constructed_ordering"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment",
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C06942": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C02299": {
+   "system": "transformer_nlp",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C00047": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C04910": {
+   "system": "transformer_nlp",
+   "task": "requirement_extraction",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C05488": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C00263": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C03333": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "v_organizational_decision"
+   ],
+   "endpoint_axes": [
+    "v_organizational_decision"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C05054": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C02670": {
+   "system": "llm",
+   "task": "resume_screening",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "i_source_grounding"
+   ],
+   "endpoint_axes": [
+    "i_source_grounding"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C06161": {
+   "system": "transformer_nlp",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment",
+    "v_organizational_decision"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment",
+    "v_organizational_decision"
+   ],
+   "missing_category": "negative",
+   "missing_where": "model_prompt",
+   "cost": "yes"
+  },
+  "C03191": {
+   "system": "llm",
+   "task": "interview",
+   "evaluation": "field_experiment",
+   "include": true,
+   "label_axes": [
+    "i_source_grounding",
+    "iv_rater_impression"
+   ],
+   "endpoint_axes": [
+    "i_source_grounding",
+    "iv_rater_impression"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C06026": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment",
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment",
+    "job_side_annotation"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "X00207": {
+   "system": "transformer_nlp",
+   "task": "requirement_extraction",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C05580": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "audit",
+   "include": false,
+   "label_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C06798": {
+   "system": "no_ai",
+   "task": "other",
+   "evaluation": "none",
+   "include": false,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "none"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C05269": {
+   "system": "llm",
+   "task": "requirement_extraction",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C05949": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "user_study",
+   "include": false,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "none"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C06180": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "experiment",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "i_source_grounding"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C00070": {
+   "system": "transformer_nlp",
+   "task": "other",
+   "evaluation": "benchmark",
+   "include": false,
+   "label_axes": [
+    "i_source_grounding"
+   ],
+   "endpoint_axes": [
+    "i_source_grounding"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C04767": {
+   "system": "other_ml",
+   "task": "interview",
+   "evaluation": "benchmark",
+   "include": false,
+   "label_axes": [
+    "iv_rater_impression"
+   ],
+   "endpoint_axes": [
+    "iv_rater_impression"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C02247": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "benchmark",
+   "include": false,
+   "label_axes": [
+    "vii_constructed_ordering"
+   ],
+   "endpoint_axes": [
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C02745": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "experiment",
+   "include": false,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C03187": {
+   "system": "transformer_nlp",
+   "task": "requirement_extraction",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C05006": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "experiment",
+   "include": true,
+   "label_axes": [
+    "i_source_grounding"
+   ],
+   "endpoint_axes": [
+    "i_source_grounding"
+   ],
+   "missing_category": "negative",
+   "missing_where": "model_prompt",
+   "cost": "no"
+  },
+  "C04521": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "user_study",
+   "include": true,
+   "label_axes": [
+    "i_source_grounding"
+   ],
+   "endpoint_axes": [
+    "i_source_grounding"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C07490": {
+   "system": "transformer_nlp",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C03234": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "user_study",
+   "include": false,
+   "label_axes": [
+    "iii_written_qualification_judgment",
+    "iv_rater_impression"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment",
+    "iv_rater_impression"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "X00236": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C06241": {
+   "system": "llm",
+   "task": "requirement_extraction",
+   "evaluation": "none",
+   "include": false,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "none"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C07265": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C01874": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "benchmark",
+   "include": false,
+   "label_axes": [
+    "i_source_grounding"
+   ],
+   "endpoint_axes": [
+    "i_source_grounding"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C02606": {
+   "system": "transformer_nlp",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "v_organizational_decision"
+   ],
+   "endpoint_axes": [
+    "v_organizational_decision"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C04412": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "user_study",
+   "include": false,
+   "label_axes": [
+    "iv_rater_impression"
+   ],
+   "endpoint_axes": [
+    "iv_rater_impression"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C03662": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C05288": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "none"
+   ],
+   "missing_category": "negative",
+   "missing_where": "scoring_step",
+   "cost": "no"
+  },
+  "C01583": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "i_source_grounding"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C05829": {
+   "system": "transformer_nlp",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "v_organizational_decision"
+   ],
+   "endpoint_axes": [
+    "v_organizational_decision"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C04930": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "benchmark",
+   "include": false,
+   "label_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C02817": {
+   "system": "other_ml",
+   "task": "interview",
+   "evaluation": "field_experiment",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment",
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C06951": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C04512": {
+   "system": "transformer_nlp",
+   "task": "requirement_extraction",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C02998": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "field_experiment",
+   "include": true,
+   "label_axes": [
+    "v_organizational_decision"
+   ],
+   "endpoint_axes": [
+    "v_organizational_decision"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C03077": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "benchmark",
+   "include": false,
+   "label_axes": [
+    "i_source_grounding"
+   ],
+   "endpoint_axes": [
+    "i_source_grounding"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C06248": {
+   "system": "llm",
+   "task": "requirement_extraction",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "i_source_grounding",
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "i_source_grounding",
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C05737": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation",
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C03983": {
+   "system": "llm",
+   "task": "interview",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C06238": {
+   "system": "transformer_nlp",
+   "task": "requirement_extraction",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C01175": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment",
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "C01937": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C03702": {
+   "system": "no_ai",
+   "task": "other",
+   "evaluation": "none",
+   "include": false,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "v_organizational_decision"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C02072": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "none",
+   "include": false,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "none"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C01773": {
+   "system": "other_ml",
+   "task": "interview",
+   "evaluation": "benchmark",
+   "include": false,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C02648": {
+   "system": "transformer_nlp",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C03320": {
+   "system": "transformer_nlp",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "v_organizational_decision"
+   ],
+   "endpoint_axes": [
+    "v_organizational_decision"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C01301": {
+   "system": "transformer_nlp",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "none"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C05590": {
+   "system": "transformer_nlp",
+   "task": "requirement_extraction",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "C00226": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "benchmark",
+   "include": false,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "X00088": {
+   "system": "transformer_nlp",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "v_organizational_decision"
+   ],
+   "endpoint_axes": [
+    "v_organizational_decision"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "K01": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "v_organizational_decision"
+   ],
+   "endpoint_axes": [
+    "v_organizational_decision"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "K02": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "v_organizational_decision"
+   ],
+   "endpoint_axes": [
+    "v_organizational_decision"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "K03": {
+   "system": "transformer_nlp",
+   "task": "requirement_extraction",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "job_side_annotation"
+   ],
+   "endpoint_axes": [
+    "job_side_annotation"
+   ],
+   "missing_category": "not_applicable",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "K04": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "missing_category": "negative",
+   "missing_where": "model_prompt",
+   "cost": "yes"
+  },
+  "K05": {
+   "system": "llm",
+   "task": "interview",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "i_source_grounding",
+    "iv_rater_impression"
+   ],
+   "endpoint_axes": [
+    "i_source_grounding",
+    "iv_rater_impression"
+   ],
+   "missing_category": "unknown",
+   "missing_where": "training_target",
+   "cost": "yes"
+  },
+  "K06": {
+   "system": "other_ml",
+   "task": "interview",
+   "evaluation": "benchmark",
+   "include": false,
+   "label_axes": [
+    "iv_rater_impression"
+   ],
+   "endpoint_axes": [
+    "iv_rater_impression"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "K07": {
+   "system": "llm",
+   "task": "other",
+   "evaluation": "benchmark",
+   "include": false,
+   "label_axes": [
+    "i_source_grounding"
+   ],
+   "endpoint_axes": [
+    "i_source_grounding",
+    "iv_rater_impression",
+    "perturbation_audit"
+   ],
+   "missing_category": "unknown",
+   "missing_where": "model_prompt",
+   "cost": "yes"
+  },
+  "K08": {
+   "system": "llm",
+   "task": "interview",
+   "evaluation": "field_experiment",
+   "include": true,
+   "label_axes": [
+    "iv_rater_impression",
+    "v_organizational_decision",
+    "vi_post_hire_outcome"
+   ],
+   "endpoint_axes": [
+    "iv_rater_impression",
+    "v_organizational_decision",
+    "vi_post_hire_outcome"
+   ],
+   "missing_category": "unknown",
+   "missing_where": "author_analysis",
+   "cost": "no"
+  },
+  "K09": {
+   "system": "llm",
+   "task": "interview",
+   "evaluation": "field_experiment",
+   "include": true,
+   "label_axes": [
+    "i_source_grounding",
+    "v_organizational_decision"
+   ],
+   "endpoint_axes": [
+    "i_source_grounding",
+    "v_organizational_decision"
+   ],
+   "missing_category": "negative",
+   "missing_where": "scoring_step",
+   "cost": "yes"
+  },
+  "K10": {
+   "system": "llm",
+   "task": "interview",
+   "evaluation": "user_study",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "iv_rater_impression"
+   ],
+   "missing_category": "present",
+   "missing_where": "model_prompt",
+   "cost": "no"
+  },
+  "K11": {
+   "system": "llm",
+   "task": "resume_screening",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "endpoint_axes": [
+    "iii_written_qualification_judgment"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "K12": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "K13": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "negative",
+   "missing_where": "model_prompt",
+   "cost": "no"
+  },
+  "K14": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit",
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "K15": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "experiment",
+   "include": true,
+   "label_axes": [
+    "none"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "no"
+  },
+  "K16": {
+   "system": "llm",
+   "task": "matching_or_ranking",
+   "evaluation": "benchmark",
+   "include": true,
+   "label_axes": [
+    "v_organizational_decision"
+   ],
+   "endpoint_axes": [
+    "v_organizational_decision"
+   ],
+   "missing_category": "no_rule_stated",
+   "missing_where": "none",
+   "cost": "yes"
+  },
+  "K17": {
+   "system": "llm",
+   "task": "audit_of_hiring_system",
+   "evaluation": "audit",
+   "include": true,
+   "label_axes": [
+    "vii_constructed_ordering"
+   ],
+   "endpoint_axes": [
+    "perturbation_audit",
+    "vii_constructed_ordering"
+   ],
+   "missing_category": "negative",
+   "missing_where": "author_analysis",
+   "cost": "no"
+  }
+ }
+}

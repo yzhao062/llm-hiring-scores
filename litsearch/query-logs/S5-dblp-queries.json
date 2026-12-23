@@ -1,0 +1,2330 @@
+[
+ {
+  "query": "large language model resume",
+  "n_returned": 17,
+  "n_kept": 16,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "large language model CV",
+  "n_returned": 20,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "large language model hiring",
+  "n_returned": 14,
+  "n_kept": 14,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "large language model recruitment",
+  "n_returned": 9,
+  "n_kept": 9,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "large language model job matching",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "large language model person-job fit",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "large language model candidate screening",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "large language model job interview",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "large language model interview assessment",
+  "n_returned": 10,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "large language model talent assessment",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "large language model applicant",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "large language model job posting",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "large language model skill extraction",
+  "n_returned": 7,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "LLM resume",
+  "n_returned": 45,
+  "n_kept": 44,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "LLM CV",
+  "n_returned": 53,
+  "n_kept": 10,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "LLM hiring",
+  "n_returned": 26,
+  "n_kept": 26,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "LLM recruitment",
+  "n_returned": 26,
+  "n_kept": 26,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "LLM job matching",
+  "n_returned": 14,
+  "n_kept": 11,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "LLM person-job fit",
+  "n_returned": 4,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "LLM candidate screening",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "LLM job interview",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "LLM interview assessment",
+  "n_returned": 2,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "LLM talent assessment",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "LLM applicant",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "LLM job posting",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "LLM skill extraction",
+  "n_returned": 5,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "GPT resume",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "GPT CV",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "GPT hiring",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "GPT recruitment",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "GPT job matching",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "GPT person-job fit",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "GPT candidate screening",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "GPT job interview",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "GPT interview assessment",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "GPT talent assessment",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "GPT applicant",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "GPT job posting",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "GPT skill extraction",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "ChatGPT resume",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "ChatGPT CV",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "ChatGPT hiring",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "ChatGPT recruitment",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "ChatGPT job matching",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "ChatGPT person-job fit",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "ChatGPT candidate screening",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "ChatGPT job interview",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "ChatGPT interview assessment",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "ChatGPT talent assessment",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "ChatGPT applicant",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "ChatGPT job posting",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "ChatGPT skill extraction",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "language model resume",
+  "n_returned": 22,
+  "n_kept": 21,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "language model CV",
+  "n_returned": 27,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "language model hiring",
+  "n_returned": 15,
+  "n_kept": 15,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "language model recruitment",
+  "n_returned": 11,
+  "n_kept": 11,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "language model job matching",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "language model person-job fit",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "language model candidate screening",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "language model job interview",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "language model interview assessment",
+  "n_returned": 11,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "language model talent assessment",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "language model applicant",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "language model job posting",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "language model skill extraction",
+  "n_returned": 9,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "BERT resume",
+  "n_returned": 5,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "BERT hiring",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "BERT recruitment",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "BERT job matching",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "BERT applicant",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "BERT job interview",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "BERT talent",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "BERT job description",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "BERT job posting",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "BERT job recommendation",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "transformer resume",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "transformer hiring",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "transformer recruitment",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "transformer job matching",
+  "n_returned": 4,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "transformer applicant",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "transformer job interview",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "transformer talent",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "transformer job description",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "transformer job posting",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "transformer job recommendation",
+  "n_returned": 4,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "NLP resume",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "NLP hiring",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "NLP recruitment",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "NLP job matching",
+  "n_returned": 4,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "NLP applicant",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "NLP job interview",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "NLP talent",
+  "n_returned": 4,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "NLP job description",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "NLP job posting",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "NLP job recommendation",
+  "n_returned": 2,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "generative AI resume",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "generative AI hiring",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "generative AI recruitment",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "generative AI job matching",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "generative AI applicant",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "generative AI job interview",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "generative AI talent",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "generative AI job description",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "generative AI job posting",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "generative AI job recommendation",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "natural language processing resume",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "natural language processing hiring",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "natural language processing recruitment",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "natural language processing job matching",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "natural language processing applicant",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "natural language processing job interview",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "natural language processing talent",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "natural language processing job description",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "natural language processing job posting",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "natural language processing job recommendation",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "large language model CVs",
+  "n_returned": 2,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "large language model job ads",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "large language model interviewer",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "large language model employer",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:07Z"
+ },
+ {
+  "query": "large language model employment",
+  "n_returned": 5,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "large language model labor market",
+  "n_returned": 7,
+  "n_kept": 7,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "large language model vacancy",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "large language model vacancies",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "large language model recruit",
+  "n_returned": 14,
+  "n_kept": 14,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "large language model hire",
+  "n_returned": 3,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "large language model job ad",
+  "n_returned": 2,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "LLM CVs",
+  "n_returned": 6,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "LLM job ads",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "LLM interviewer",
+  "n_returned": 7,
+  "n_kept": 7,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "LLM employer",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "LLM employment",
+  "n_returned": 4,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "LLM labor market",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "LLM vacancy",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "LLM vacancies",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "LLM recruit",
+  "n_returned": 28,
+  "n_kept": 28,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "LLM hire",
+  "n_returned": 6,
+  "n_kept": 6,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "LLM job ad",
+  "n_returned": 5,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "GPT CVs",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "GPT job ads",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "GPT interviewer",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "GPT employer",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "GPT employment",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "GPT labor market",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "GPT vacancy",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "GPT vacancies",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "GPT recruit",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "GPT hire",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "GPT job ad",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "ChatGPT CVs",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "ChatGPT job ads",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "ChatGPT interviewer",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "ChatGPT employer",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "ChatGPT employment",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "ChatGPT labor market",
+  "n_returned": 5,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "ChatGPT vacancy",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "ChatGPT vacancies",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "ChatGPT recruit",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "ChatGPT hire",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "ChatGPT job ad",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "language model CVs",
+  "n_returned": 4,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "language model job ads",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "language model interviewer",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "language model employer",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "language model employment",
+  "n_returned": 5,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "language model labor market",
+  "n_returned": 8,
+  "n_kept": 8,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "language model vacancy",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "language model vacancies",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "language model recruit",
+  "n_returned": 17,
+  "n_kept": 17,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "language model hire",
+  "n_returned": 7,
+  "n_kept": 6,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "language model job ad",
+  "n_returned": 3,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "BERT CVs",
+  "n_returned": 3,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "BERT job ads",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "BERT interviewer",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "BERT employer",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "BERT employment",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "BERT labor market",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "BERT vacancy",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "BERT vacancies",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "BERT recruit",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "BERT hire",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "BERT CV",
+  "n_returned": 7,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "BERT job ad",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "transformer CVs",
+  "n_returned": 3,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "transformer job ads",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "transformer interviewer",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "transformer employer",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "transformer employment",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "transformer labor market",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "transformer vacancy",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "transformer vacancies",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "transformer recruit",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "transformer hire",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "transformer CV",
+  "n_returned": 34,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "transformer job ad",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "NLP CVs",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "NLP job ads",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "NLP interviewer",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "NLP employer",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "NLP employment",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "NLP labor market",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "NLP vacancy",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "NLP vacancies",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "NLP recruit",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "NLP hire",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "NLP CV",
+  "n_returned": 9,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "NLP job ad",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "generative AI CVs",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "generative AI job ads",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "generative AI interviewer",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "generative AI employer",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "generative AI employment",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "generative AI labor market",
+  "n_returned": 7,
+  "n_kept": 6,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "generative AI vacancy",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "generative AI vacancies",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "generative AI recruit",
+  "n_returned": 4,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "generative AI hire",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "generative AI CV",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "generative AI job ad",
+  "n_returned": 2,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "natural language processing CVs",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "natural language processing job ads",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "natural language processing interviewer",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "natural language processing employer",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "natural language processing employment",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "natural language processing labor market",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "natural language processing vacancy",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "natural language processing vacancies",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "natural language processing recruit",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "natural language processing hire",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "natural language processing CV",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "natural language processing job ad",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "vacancies",
+  "n_returned": 18,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job vacancy",
+  "n_returned": 3,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "resume",
+  "n_returned": 242,
+  "n_kept": 85,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "curriculum vitae",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "hiring",
+  "n_returned": 231,
+  "n_kept": 51,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "recruit",
+  "n_returned": 486,
+  "n_kept": 62,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "recruitment",
+  "n_returned": 390,
+  "n_kept": 47,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job description",
+  "n_returned": 24,
+  "n_kept": 12,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job advertisement",
+  "n_returned": 41,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job posting",
+  "n_returned": 47,
+  "n_kept": 8,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "vacancy",
+  "n_returned": 44,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "person-job",
+  "n_returned": 83,
+  "n_kept": 10,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job matching",
+  "n_returned": 107,
+  "n_kept": 21,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job recommendation",
+  "n_returned": 96,
+  "n_kept": 24,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "candidate screening",
+  "n_returned": 20,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "applicant",
+  "n_returned": 49,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job interview",
+  "n_returned": 58,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "interviewer",
+  "n_returned": 44,
+  "n_kept": 10,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "talent",
+  "n_returned": 394,
+  "n_kept": 27,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "employment",
+  "n_returned": 319,
+  "n_kept": 17,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "employer",
+  "n_returned": 61,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "labor market",
+  "n_returned": 157,
+  "n_kept": 25,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "labour market",
+  "n_returned": 53,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "workforce selection",
+  "n_returned": 2,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "skill extraction",
+  "n_returned": 43,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "skill taxonomy",
+  "n_returned": 18,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "occupation",
+  "n_returned": 490,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job seeker",
+  "n_returned": 40,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "candidate ranking",
+  "n_returned": 41,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "resume parsing",
+  "n_returned": 9,
+  "n_kept": 6,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "resume screening",
+  "n_returned": 35,
+  "n_kept": 21,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "interview scoring",
+  "n_returned": 4,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "automated interview",
+  "n_returned": 25,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "hiring bias",
+  "n_returned": 51,
+  "n_kept": 26,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "hiring discrimination",
+  "n_returned": 9,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "hiring audit",
+  "n_returned": 6,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "human resource",
+  "n_returned": 491,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "hiring venue:FAccT: year:2023-2026",
+  "n_returned": 4,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "recruit venue:FAccT: year:2023-2026",
+  "n_returned": 3,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "resume venue:FAccT: year:2023-2026",
+  "n_returned": 3,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job venue:FAccT: year:2023-2026",
+  "n_returned": 5,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "candidate venue:FAccT: year:2023-2026",
+  "n_returned": 2,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "interview venue:FAccT: year:2023-2026",
+  "n_returned": 2,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "applicant venue:FAccT: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "talent venue:FAccT: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "employ venue:FAccT: year:2023-2026",
+  "n_returned": 2,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "workforce venue:FAccT: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "hiring venue:AIES: year:2023-2026",
+  "n_returned": 4,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "recruit venue:AIES: year:2023-2026",
+  "n_returned": 2,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "resume venue:AIES: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job venue:AIES: year:2023-2026",
+  "n_returned": 2,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "candidate venue:AIES: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "interview venue:AIES: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "applicant venue:AIES: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "talent venue:AIES: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "employ venue:AIES: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "workforce venue:AIES: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "hiring venue:EAAMO: year:2023-2026",
+  "n_returned": 2,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "recruit venue:EAAMO: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "resume venue:EAAMO: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job venue:EAAMO: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "candidate venue:EAAMO: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "interview venue:EAAMO: year:2023-2026",
+  "n_returned": 2,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "applicant venue:EAAMO: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "talent venue:EAAMO: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "employ venue:EAAMO: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "workforce venue:EAAMO: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "hiring venue:CHI: year:2023-2026",
+  "n_returned": 5,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "recruit venue:CHI: year:2023-2026",
+  "n_returned": 4,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "resume venue:CHI: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job venue:CHI: year:2023-2026",
+  "n_returned": 19,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "candidate venue:CHI: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "interview venue:CHI: year:2023-2026",
+  "n_returned": 32,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "applicant venue:CHI: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "talent venue:CHI: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "employ venue:CHI: year:2023-2026",
+  "n_returned": 14,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "workforce venue:CHI: year:2023-2026",
+  "n_returned": 3,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "hiring venue:CSCW: year:2023-2026",
+  "n_returned": 3,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "recruit venue:CSCW: year:2023-2026",
+  "n_returned": 3,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "resume venue:CSCW: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job venue:CSCW: year:2023-2026",
+  "n_returned": 13,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "candidate venue:CSCW: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "interview venue:CSCW: year:2023-2026",
+  "n_returned": 13,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "applicant venue:CSCW: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "talent venue:CSCW: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "employ venue:CSCW: year:2023-2026",
+  "n_returned": 10,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "workforce venue:CSCW: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "hiring venue:WWW: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "recruit venue:WWW: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "resume venue:WWW: year:2023-2026",
+  "n_returned": 2,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job venue:WWW: year:2023-2026",
+  "n_returned": 4,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "candidate venue:WWW: year:2023-2026",
+  "n_returned": 4,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "interview venue:WWW: year:2023-2026",
+  "n_returned": 2,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "applicant venue:WWW: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "talent venue:WWW: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "employ venue:WWW: year:2023-2026",
+  "n_returned": 2,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "workforce venue:WWW: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "hiring venue:KDD: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "recruit venue:KDD: year:2023-2026",
+  "n_returned": 3,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "resume venue:KDD: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job venue:KDD: year:2023-2026",
+  "n_returned": 8,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "candidate venue:KDD: year:2023-2026",
+  "n_returned": 3,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "interview venue:KDD: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "applicant venue:KDD: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "talent venue:KDD: year:2023-2026",
+  "n_returned": 4,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "employ venue:KDD: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "workforce venue:KDD: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "hiring venue:SIGIR: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "recruit venue:SIGIR: year:2023-2026",
+  "n_returned": 2,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "resume venue:SIGIR: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job venue:SIGIR: year:2023-2026",
+  "n_returned": 4,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "candidate venue:SIGIR: year:2023-2026",
+  "n_returned": 3,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "interview venue:SIGIR: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "applicant venue:SIGIR: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "talent venue:SIGIR: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "employ venue:SIGIR: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "workforce venue:SIGIR: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "hiring venue:CIKM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "recruit venue:CIKM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "resume venue:CIKM: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job venue:CIKM: year:2023-2026",
+  "n_returned": 3,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "candidate venue:CIKM: year:2023-2026",
+  "n_returned": 2,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "interview venue:CIKM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "applicant venue:CIKM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "talent venue:CIKM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "employ venue:CIKM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "workforce venue:CIKM: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "hiring venue:RecSys: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "recruit venue:RecSys: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "resume venue:RecSys: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job venue:RecSys: year:2023-2026",
+  "n_returned": 5,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "candidate venue:RecSys: year:2023-2026",
+  "n_returned": 3,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "interview venue:RecSys: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "applicant venue:RecSys: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "talent venue:RecSys: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "employ venue:RecSys: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "workforce venue:RecSys: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "hiring venue:WSDM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "recruit venue:WSDM: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "resume venue:WSDM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job venue:WSDM: year:2023-2026",
+  "n_returned": 2,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "candidate venue:WSDM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "interview venue:WSDM: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "applicant venue:WSDM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "talent venue:WSDM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "employ venue:WSDM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "workforce venue:WSDM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "hiring venue:ICWSM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "recruit venue:ICWSM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "resume venue:ICWSM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "job venue:ICWSM: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "candidate venue:ICWSM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "interview venue:ICWSM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "applicant venue:ICWSM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "talent venue:ICWSM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "employ venue:ICWSM: year:2023-2026",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "workforce venue:ICWSM: year:2023-2026",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:31:08Z"
+ },
+ {
+  "query": "[full scan] TASK-term AND MODEL-term regex over all 2023-2026 dump records",
+  "n_returned": 2210593,
+  "n_kept": 346,
+  "run_at_utc": "2026-12-05T05:31:14Z"
+ }
+]

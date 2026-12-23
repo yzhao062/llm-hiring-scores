@@ -1,0 +1,28 @@
+{
+ "key": "C07107",
+ "include": false,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "other"
+ },
+ "criterion2_evaluation": {
+  "value": "experiment"
+ },
+ "label_meaning": {
+  "axes": [
+   "none"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "none"
+  ]
+ },
+ "missing_evidence": {
+  "category": "not_applicable",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

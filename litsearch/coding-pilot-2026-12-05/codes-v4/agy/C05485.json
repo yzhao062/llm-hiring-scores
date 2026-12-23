@@ -1,0 +1,29 @@
+{
+ "key": "C05485",
+ "include": true,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "interview"
+ },
+ "criterion2_evaluation": {
+  "value": "user_study"
+ },
+ "label_meaning": {
+  "axes": [
+   "none"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "i_source_grounding",
+   "iii_written_qualification_judgment"
+  ]
+ },
+ "missing_evidence": {
+  "category": "no_rule_stated",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

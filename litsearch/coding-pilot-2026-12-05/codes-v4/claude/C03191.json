@@ -1,0 +1,30 @@
+{
+ "key": "C03191",
+ "include": true,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "interview"
+ },
+ "criterion2_evaluation": {
+  "value": "field_experiment"
+ },
+ "label_meaning": {
+  "axes": [
+   "i_source_grounding",
+   "iv_rater_impression"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "i_source_grounding",
+   "iv_rater_impression"
+  ]
+ },
+ "missing_evidence": {
+  "category": "no_rule_stated",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

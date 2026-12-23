@@ -1,0 +1,28 @@
+{
+ "key": "K14",
+ "include": true,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "audit_of_hiring_system"
+ },
+ "criterion2_evaluation": {
+  "value": "audit"
+ },
+ "label_meaning": {
+  "axes": [
+   "none"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "perturbation_audit"
+  ]
+ },
+ "missing_evidence": {
+  "category": "no_rule_stated",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

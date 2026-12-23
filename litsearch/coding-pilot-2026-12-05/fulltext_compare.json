@@ -1,0 +1,64 @@
+{
+ "closed": {
+  "evaluation": {
+   "audit": 69,
+   "benchmark": 273,
+   "experiment": 167,
+   "field_experiment": 15,
+   "split": 110,
+   "user_study": 37
+  },
+  "n": 671,
+  "system": {
+   "large_language_model": 412,
+   "other_machine_learning": 9,
+   "other_transformer_nlp": 181,
+   "split": 69
+  },
+  "task": {
+   "audit_of_hiring_system": 40,
+   "interview": 127,
+   "matching_or_ranking": 172,
+   "requirement_extraction": 53,
+   "resume_screening": 191,
+   "split": 88
+  },
+  "year": {
+   "2023": 37,
+   "2024": 74,
+   "2025": 219,
+   "2026": 341
+  }
+ },
+ "open": {
+  "evaluation": {
+   "audit": 71,
+   "benchmark": 138,
+   "experiment": 35,
+   "field_experiment": 9,
+   "split": 74,
+   "user_study": 17
+  },
+  "n": 344,
+  "system": {
+   "large_language_model": 265,
+   "other_machine_learning": 5,
+   "other_transformer_nlp": 54,
+   "split": 20
+  },
+  "task": {
+   "audit_of_hiring_system": 65,
+   "interview": 36,
+   "matching_or_ranking": 94,
+   "requirement_extraction": 37,
+   "resume_screening": 44,
+   "split": 68
+  },
+  "year": {
+   "2023": 30,
+   "2024": 52,
+   "2025": 109,
+   "2026": 153
+  }
+ }
+}

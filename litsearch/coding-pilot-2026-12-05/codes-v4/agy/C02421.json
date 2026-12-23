@@ -1,0 +1,28 @@
+{
+ "key": "C02421",
+ "include": true,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "interview"
+ },
+ "criterion2_evaluation": {
+  "value": "user_study"
+ },
+ "label_meaning": {
+  "axes": [
+   "none"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "none"
+  ]
+ },
+ "missing_evidence": {
+  "category": "negative",
+  "where": "model_prompt"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

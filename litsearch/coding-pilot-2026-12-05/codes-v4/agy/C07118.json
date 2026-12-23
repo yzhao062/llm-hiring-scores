@@ -1,0 +1,29 @@
+{
+ "key": "C07118",
+ "include": true,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "resume_screening"
+ },
+ "criterion2_evaluation": {
+  "value": "experiment"
+ },
+ "label_meaning": {
+  "axes": [
+   "vii_constructed_ordering"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "vii_constructed_ordering",
+   "perturbation_audit"
+  ]
+ },
+ "missing_evidence": {
+  "category": "no_rule_stated",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "yes"
+ }
+}

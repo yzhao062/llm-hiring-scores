@@ -1,0 +1,112 @@
+{
+ "C00226": [
+  {
+   "field": "label_axes",
+   "final_value": "job_side_annotation"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "job_side_annotation"
+  }
+ ],
+ "C04512": [
+  {
+   "field": "system",
+   "final_value": "transformer_nlp"
+  }
+ ],
+ "C02648": [
+  {
+   "field": "label_axes",
+   "final_value": "iii_written_qualification_judgment"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "iii_written_qualification_judgment"
+  }
+ ],
+ "C01175": [
+  {
+   "field": "label_axes",
+   "final_value": "iii_written_qualification_judgment, job_side_annotation"
+  }
+ ],
+ "C03702": [
+  {
+   "field": "system",
+   "final_value": "no_ai"
+  },
+  {
+   "field": "label_axes",
+   "final_value": "none"
+  }
+ ],
+ "C01937": [
+  {
+   "field": "label_axes",
+   "final_value": "iii_written_qualification_judgment"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "perturbation_audit"
+  }
+ ],
+ "C01773": [
+  {
+   "field": "system",
+   "final_value": "other_ml"
+  },
+  {
+   "field": "task",
+   "final_value": "interview"
+  }
+ ],
+ "C02606": [
+  {
+   "field": "label_axes",
+   "final_value": "v_organizational_decision"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "v_organizational_decision"
+  }
+ ],
+ "C06248": [
+  {
+   "field": "evaluation",
+   "final_value": "benchmark"
+  },
+  {
+   "field": "label_axes",
+   "final_value": "i_source_grounding, job_side_annotation"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "i_source_grounding, job_side_annotation"
+  }
+ ],
+ "C05737": [
+  {
+   "field": "label_axes",
+   "final_value": "job_side_annotation"
+  },
+  {
+   "field": "endpoint_axes",
+   "final_value": "job_side_annotation, perturbation_audit"
+  }
+ ],
+ "C02817": [
+  {
+   "field": "task",
+   "final_value": "interview"
+  },
+  {
+   "field": "label_axes",
+   "final_value": "none"
+  },
+  {
+   "field": "cost",
+   "final_value": "no"
+  }
+ ]
+}

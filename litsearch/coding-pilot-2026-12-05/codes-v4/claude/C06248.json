@@ -1,0 +1,30 @@
+{
+ "key": "C06248",
+ "include": true,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "requirement_extraction"
+ },
+ "criterion2_evaluation": {
+  "value": "experiment"
+ },
+ "label_meaning": {
+  "axes": [
+   "i_source_grounding",
+   "job_side_annotation"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "i_source_grounding",
+   "job_side_annotation"
+  ]
+ },
+ "missing_evidence": {
+  "category": "not_applicable",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

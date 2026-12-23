@@ -1,0 +1,29 @@
+{
+ "key": "K17",
+ "include": true,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "audit_of_hiring_system"
+ },
+ "criterion2_evaluation": {
+  "value": "audit"
+ },
+ "label_meaning": {
+  "axes": [
+   "vii_constructed_ordering"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "vii_constructed_ordering",
+   "perturbation_audit"
+  ]
+ },
+ "missing_evidence": {
+  "category": "negative",
+  "where": "author_analysis"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

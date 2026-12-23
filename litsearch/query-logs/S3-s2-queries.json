@@ -1,0 +1,902 @@
+[
+ {
+  "query": "\"large language model\" + resume",
+  "n_returned": 420,
+  "n_kept": 357,
+  "run_at_utc": "2026-12-05T05:19:35Z"
+ },
+ {
+  "query": "\"large language model\" + CV",
+  "n_returned": 228,
+  "n_kept": 196,
+  "run_at_utc": "2026-12-05T05:19:37Z"
+ },
+ {
+  "query": "\"large language model\" + hiring",
+  "n_returned": 326,
+  "n_kept": 191,
+  "run_at_utc": "2026-12-05T05:19:40Z"
+ },
+ {
+  "query": "\"large language model\" + recruitment",
+  "n_returned": 843,
+  "n_kept": 571,
+  "run_at_utc": "2026-12-05T05:20:21Z"
+ },
+ {
+  "query": "\"large language model\" + \"job matching\"",
+  "n_returned": 60,
+  "n_kept": 12,
+  "run_at_utc": "2026-12-05T05:22:10Z"
+ },
+ {
+  "query": "\"large language model\" + \"person-job fit\"",
+  "n_returned": 6,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:22:12Z"
+ },
+ {
+  "query": "\"large language model\" + \"candidate screening\"",
+  "n_returned": 25,
+  "n_kept": 8,
+  "run_at_utc": "2026-12-05T05:23:00Z"
+ },
+ {
+  "query": "\"large language model\" + \"job interview\"",
+  "n_returned": 28,
+  "n_kept": 18,
+  "run_at_utc": "2026-12-05T05:23:17Z"
+ },
+ {
+  "query": "\"large language model\" + \"interview assessment\"",
+  "n_returned": 11,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:24:05Z"
+ },
+ {
+  "query": "\"large language model\" + \"talent assessment\"",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:24:07Z"
+ },
+ {
+  "query": "\"large language model\" + applicant",
+  "n_returned": 192,
+  "n_kept": 77,
+  "run_at_utc": "2026-12-05T05:24:24Z"
+ },
+ {
+  "query": "\"large language model\" + \"job posting\"",
+  "n_returned": 80,
+  "n_kept": 32,
+  "run_at_utc": "2026-12-05T05:26:13Z"
+ },
+ {
+  "query": "\"large language model\" + \"skill extraction\"",
+  "n_returned": 59,
+  "n_kept": 13,
+  "run_at_utc": "2026-12-05T05:26:30Z"
+ },
+ {
+  "query": "LLM + resume",
+  "n_returned": 463,
+  "n_kept": 109,
+  "run_at_utc": "2026-12-05T05:26:32Z"
+ },
+ {
+  "query": "LLM + CV",
+  "n_returned": 249,
+  "n_kept": 49,
+  "run_at_utc": "2026-12-05T05:27:21Z"
+ },
+ {
+  "query": "LLM + hiring",
+  "n_returned": 324,
+  "n_kept": 34,
+  "run_at_utc": "2026-12-05T05:27:38Z"
+ },
+ {
+  "query": "LLM + recruitment",
+  "n_returned": 730,
+  "n_kept": 82,
+  "run_at_utc": "2026-12-05T05:27:41Z"
+ },
+ {
+  "query": "LLM + \"job matching\"",
+  "n_returned": 52,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:27:44Z"
+ },
+ {
+  "query": "LLM + \"person-job fit\"",
+  "n_returned": 6,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:27:46Z"
+ },
+ {
+  "query": "LLM + \"candidate screening\"",
+  "n_returned": 24,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:27:49Z"
+ },
+ {
+  "query": "LLM + \"job interview\"",
+  "n_returned": 34,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:28:06Z"
+ },
+ {
+  "query": "LLM + \"interview assessment\"",
+  "n_returned": 9,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:28:08Z"
+ },
+ {
+  "query": "LLM + \"talent assessment\"",
+  "n_returned": 2,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:28:11Z"
+ },
+ {
+  "query": "LLM + applicant",
+  "n_returned": 176,
+  "n_kept": 13,
+  "run_at_utc": "2026-12-05T05:28:28Z"
+ },
+ {
+  "query": "LLM + \"job posting\"",
+  "n_returned": 83,
+  "n_kept": 17,
+  "run_at_utc": "2026-12-05T05:28:46Z"
+ },
+ {
+  "query": "LLM + \"skill extraction\"",
+  "n_returned": 63,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:28:48Z"
+ },
+ {
+  "query": "GPT + resume",
+  "n_returned": 96,
+  "n_kept": 33,
+  "run_at_utc": "2026-12-05T05:28:51Z"
+ },
+ {
+  "query": "GPT + CV",
+  "n_returned": 79,
+  "n_kept": 36,
+  "run_at_utc": "2026-12-05T05:28:53Z"
+ },
+ {
+  "query": "GPT + hiring",
+  "n_returned": 86,
+  "n_kept": 20,
+  "run_at_utc": "2026-12-05T05:28:55Z"
+ },
+ {
+  "query": "GPT + recruitment",
+  "n_returned": 247,
+  "n_kept": 72,
+  "run_at_utc": "2026-12-05T05:29:13Z"
+ },
+ {
+  "query": "GPT + \"job matching\"",
+  "n_returned": 15,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:29:31Z"
+ },
+ {
+  "query": "GPT + \"person-job fit\"",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:29:33Z"
+ },
+ {
+  "query": "GPT + \"job interview\"",
+  "n_returned": 10,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:33:38Z"
+ },
+ {
+  "query": "GPT + \"interview assessment\"",
+  "n_returned": 5,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:33:40Z"
+ },
+ {
+  "query": "GPT + \"talent assessment\"",
+  "n_returned": 2,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:34:28Z"
+ },
+ {
+  "query": "GPT + applicant",
+  "n_returned": 52,
+  "n_kept": 14,
+  "run_at_utc": "2026-12-05T05:34:45Z"
+ },
+ {
+  "query": "GPT + \"job posting\"",
+  "n_returned": 14,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:34:48Z"
+ },
+ {
+  "query": "GPT + \"skill extraction\"",
+  "n_returned": 10,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:34:50Z"
+ },
+ {
+  "query": "ChatGPT + resume",
+  "n_returned": 65,
+  "n_kept": 36,
+  "run_at_utc": "2026-12-05T05:35:38Z"
+ },
+ {
+  "query": "ChatGPT + CV",
+  "n_returned": 47,
+  "n_kept": 23,
+  "run_at_utc": "2026-12-05T05:35:40Z"
+ },
+ {
+  "query": "ChatGPT + hiring",
+  "n_returned": 74,
+  "n_kept": 31,
+  "run_at_utc": "2026-12-05T05:35:42Z"
+ },
+ {
+  "query": "ChatGPT + recruitment",
+  "n_returned": 426,
+  "n_kept": 265,
+  "run_at_utc": "2026-12-05T05:35:45Z"
+ },
+ {
+  "query": "ChatGPT + \"job matching\"",
+  "n_returned": 4,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:35:47Z"
+ },
+ {
+  "query": "ChatGPT + \"person-job fit\"",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:36:05Z"
+ },
+ {
+  "query": "ChatGPT + \"candidate screening\"",
+  "n_returned": 11,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:36:07Z"
+ },
+ {
+  "query": "ChatGPT + \"job interview\"",
+  "n_returned": 10,
+  "n_kept": 6,
+  "run_at_utc": "2026-12-05T05:36:09Z"
+ },
+ {
+  "query": "ChatGPT + \"interview assessment\"",
+  "n_returned": 3,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:36:27Z"
+ },
+ {
+  "query": "ChatGPT + \"talent assessment\"",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:36:29Z"
+ },
+ {
+  "query": "ChatGPT + applicant",
+  "n_returned": 87,
+  "n_kept": 38,
+  "run_at_utc": "2026-12-05T05:36:31Z"
+ },
+ {
+  "query": "ChatGPT + \"job posting\"",
+  "n_returned": 21,
+  "n_kept": 8,
+  "run_at_utc": "2026-12-05T05:37:19Z"
+ },
+ {
+  "query": "ChatGPT + \"skill extraction\"",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:37:22Z"
+ },
+ {
+  "query": "\"language model\" + resume",
+  "n_returned": 524,
+  "n_kept": 61,
+  "run_at_utc": "2026-12-05T05:37:24Z"
+ },
+ {
+  "query": "\"language model\" + CV",
+  "n_returned": 341,
+  "n_kept": 81,
+  "run_at_utc": "2026-12-05T05:37:26Z"
+ },
+ {
+  "query": "\"language model\" + hiring",
+  "n_returned": 381,
+  "n_kept": 29,
+  "run_at_utc": "2026-12-05T05:37:29Z"
+ },
+ {
+  "query": "\"language model\" + recruitment",
+  "n_returned": 982,
+  "n_kept": 77,
+  "run_at_utc": "2026-12-05T05:37:32Z"
+ },
+ {
+  "query": "\"language model\" + \"job matching\"",
+  "n_returned": 69,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:37:35Z"
+ },
+ {
+  "query": "\"language model\" + \"person-job fit\"",
+  "n_returned": 7,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:37:53Z"
+ },
+ {
+  "query": "\"language model\" + \"candidate screening\"",
+  "n_returned": 35,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:37:55Z"
+ },
+ {
+  "query": "\"language model\" + \"job interview\"",
+  "n_returned": 32,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:37:57Z"
+ },
+ {
+  "query": "\"language model\" + \"interview assessment\"",
+  "n_returned": 12,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:38:15Z"
+ },
+ {
+  "query": "\"language model\" + \"talent assessment\"",
+  "n_returned": 3,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:38:17Z"
+ },
+ {
+  "query": "\"language model\" + applicant",
+  "n_returned": 224,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:38:34Z"
+ },
+ {
+  "query": "\"language model\" + \"job posting\"",
+  "n_returned": 89,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:38:37Z"
+ },
+ {
+  "query": "\"language model\" + \"skill extraction\"",
+  "n_returned": 70,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:38:39Z"
+ },
+ {
+  "query": "GPT + \"candidate screening\"",
+  "n_returned": 1,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:39:18Z"
+ },
+ {
+  "query": "\"resume screening\" + (LLM | \"language model\" | GPT | ChatGPT)",
+  "n_returned": 90,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:39:20Z"
+ },
+ {
+  "query": "\"resume parsing\" + (NLP | BERT | transformer | LLM | \"language model\")",
+  "n_returned": 139,
+  "n_kept": 94,
+  "run_at_utc": "2026-12-05T05:39:23Z"
+ },
+ {
+  "query": "\"resume ranking\" + (\"language model\" | LLM | BERT | GPT | transformer)",
+  "n_returned": 13,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:39:25Z"
+ },
+ {
+  "query": "\"job description\" + (\"large language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 180,
+  "n_kept": 15,
+  "run_at_utc": "2026-12-05T05:39:43Z"
+ },
+ {
+  "query": "\"job recommendation\" + (\"language model\" | LLM | BERT | transformer)",
+  "n_returned": 100,
+  "n_kept": 48,
+  "run_at_utc": "2026-12-05T05:39:45Z"
+ },
+ {
+  "query": "\"person-job matching\" + (\"language model\" | LLM | BERT | transformer)",
+  "n_returned": 14,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:39:48Z"
+ },
+ {
+  "query": "\"person-job fit\" + (BERT | transformer | \"language model\" | NLP)",
+  "n_returned": 15,
+  "n_kept": 6,
+  "run_at_utc": "2026-12-05T05:40:06Z"
+ },
+ {
+  "query": "\"job matching\" + (BERT | transformer | NLP)",
+  "n_returned": 158,
+  "n_kept": 95,
+  "run_at_utc": "2026-12-05T05:40:09Z"
+ },
+ {
+  "query": "\"automated hiring\" + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 11,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:40:11Z"
+ },
+ {
+  "query": "\"hiring discrimination\" + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 4,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:40:14Z"
+ },
+ {
+  "query": "\"hiring bias\" + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 9,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:40:31Z"
+ },
+ {
+  "query": "\"AI interviewer\" + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 45,
+  "n_kept": 12,
+  "run_at_utc": "2026-12-05T05:41:19Z"
+ },
+ {
+  "query": "\"job interview\" + (BERT | transformer | NLP | \"language model\")",
+  "n_returned": 68,
+  "n_kept": 30,
+  "run_at_utc": "2026-12-05T05:41:22Z"
+ },
+ {
+  "query": "\"interview\" + \"automated scoring\" + (\"language model\" | LLM | GPT)",
+  "n_returned": 8,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:41:25Z"
+ },
+ {
+  "query": "\"video interview\" + (LLM | \"language model\" | GPT | transformer)",
+  "n_returned": 32,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:43:13Z"
+ },
+ {
+  "query": "\"recruiter\" + (LLM | \"language model\" | GPT | ChatGPT)",
+  "n_returned": 1495,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:43:15Z"
+ },
+ {
+  "query": "talent + (\"large language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 356,
+  "n_kept": 244,
+  "run_at_utc": "2026-12-05T05:45:52Z"
+ },
+ {
+  "query": "\"applicant tracking\" + (\"language model\" | LLM | GPT)",
+  "n_returned": 58,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:46:10Z"
+ },
+ {
+  "query": "employment + (\"large language model\" | LLM | GPT | ChatGPT) + bias",
+  "n_returned": 85,
+  "n_kept": 45,
+  "run_at_utc": "2026-12-05T05:46:58Z"
+ },
+ {
+  "query": "\"labor market\" + (\"large language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 313,
+  "n_kept": 193,
+  "run_at_utc": "2026-12-05T05:47:15Z"
+ },
+ {
+  "query": "\"labour market\" + (\"language model\" | LLM | GPT)",
+  "n_returned": 72,
+  "n_kept": 35,
+  "run_at_utc": "2026-12-05T05:47:18Z"
+ },
+ {
+  "query": "\"generative AI\" + (\"job posting\" | \"job description\" | applicant | interview)",
+  "n_returned": 3102,
+  "n_kept": 202,
+  "run_at_utc": "2026-12-05T05:51:08Z"
+ },
+ {
+  "query": "BERT + (resume | recruitment | hiring | \"job posting\")",
+  "n_returned": 385,
+  "n_kept": 184,
+  "run_at_utc": "2026-12-05T05:51:20Z"
+ },
+ {
+  "query": "transformer + (resume | recruitment | hiring | \"job matching\" | \"job posting\")",
+  "n_returned": 612,
+  "n_kept": 280,
+  "run_at_utc": "2026-12-05T05:51:38Z"
+ },
+ {
+  "query": "NLP + (resume | recruitment | hiring | \"job posting\" | \"job description\")",
+  "n_returned": 1018,
+  "n_kept": 536,
+  "run_at_utc": "2026-12-05T05:51:56Z"
+ },
+ {
+  "query": "\"algorithmic hiring\" + (\"language model\" | LLM | GPT)",
+  "n_returned": 12,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:55:49Z"
+ },
+ {
+  "query": "fairness + hiring + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 119,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:55:51Z"
+ },
+ {
+  "query": "\"personnel selection\" + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 17,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:56:09Z"
+ },
+ {
+  "query": "\"human resource\" + (\"large language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 190,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:56:12Z"
+ },
+ {
+  "query": "\"human resources\" + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 271,
+  "n_kept": 6,
+  "run_at_utc": "2026-12-05T05:56:14Z"
+ },
+ {
+  "query": "\"job seeker\" + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 133,
+  "n_kept": 10,
+  "run_at_utc": "2026-12-05T05:56:17Z"
+ },
+ {
+  "query": "\"job seekers\" + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 133,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:56:20Z"
+ },
+ {
+  "query": "\"cover letter\" + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 17,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:56:22Z"
+ },
+ {
+  "query": "vacancy + (\"language model\" | LLM | GPT | BERT)",
+  "n_returned": 91,
+  "n_kept": 32,
+  "run_at_utc": "2026-12-05T05:56:24Z"
+ },
+ {
+  "query": "\"job ad\" + (\"language model\" | LLM | GPT | BERT)",
+  "n_returned": 8,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:57:12Z"
+ },
+ {
+  "query": "\"job advertisement\" + (\"language model\" | LLM | GPT | BERT)",
+  "n_returned": 57,
+  "n_kept": 6,
+  "run_at_utc": "2026-12-05T05:57:14Z"
+ },
+ {
+  "query": "\"job requirements\" + (\"language model\" | LLM | GPT | BERT)",
+  "n_returned": 71,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:57:17Z"
+ },
+ {
+  "query": "\"curriculum vitae\" + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 23,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:57:19Z"
+ },
+ {
+  "query": "\"candidate evaluation\" + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 86,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:57:21Z"
+ },
+ {
+  "query": "\"candidate ranking\" + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 75,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:57:39Z"
+ },
+ {
+  "query": "\"workforce selection\" + (\"language model\" | LLM | GPT)",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:57:57Z"
+ },
+ {
+  "query": "candidate + \"hiring\" + (\"language model\" | LLM | GPT) + audit",
+  "n_returned": 28,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:57:59Z"
+ },
+ {
+  "query": "\"intersectional bias\" + (\"resume\" | \"hiring\") + (\"language model\" | LLM | GPT)",
+  "n_returned": 5,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:58:01Z"
+ },
+ {
+  "query": "\"name bias\" + (resume | hiring) + (\"language model\" | LLM | GPT)",
+  "n_returned": 2,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:58:19Z"
+ },
+ {
+  "query": "\"human oversight\" + (hiring | recruitment | resume) + (LLM | \"language model\" | AI)",
+  "n_returned": 249,
+  "n_kept": 18,
+  "run_at_utc": "2026-12-05T05:58:21Z"
+ },
+ {
+  "query": "\"prompt injection\" + (resume | hiring | recruitment | \"job application\")",
+  "n_returned": 28,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:58:23Z"
+ },
+ {
+  "query": "perturbation + (resume | \"job matching\" | hiring) + (\"language model\" | LLM)",
+  "n_returned": 9,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:58:26Z"
+ },
+ {
+  "query": "\"generative AI\" + (recruitment | hiring | resume | recruiter)",
+  "n_returned": 618,
+  "n_kept": 227,
+  "run_at_utc": "2026-12-05T05:59:10Z"
+ },
+ {
+  "query": "ChatGPT + resume + (gender | race | bias | name)",
+  "n_returned": 13,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:59:13Z"
+ },
+ {
+  "query": "recruiter + (LLM | \"language model\" | GPT | ChatGPT)",
+  "n_returned": 1496,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:59:15Z"
+ },
+ {
+  "query": "recruiters + (LLM | \"language model\" | GPT | ChatGPT)",
+  "n_returned": 1496,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:59:36Z"
+ },
+ {
+  "query": "(\"job posting\" | \"job description\") + (\"information extraction\" | \"named entity\") + (\"language model\" | LLM | BERT)",
+  "n_returned": 37,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:59:57Z"
+ },
+ {
+  "query": "ESCO + (LLM | \"language model\" | GPT | BERT)",
+  "n_returned": 72,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T06:00:00Z"
+ },
+ {
+  "query": "\"occupation classification\" + (\"language model\" | LLM | GPT | BERT)",
+  "n_returned": 6,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:00:17Z"
+ },
+ {
+  "query": "\"AI screening\" + (resume | hiring | candidate | applicant)",
+  "n_returned": 27,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T06:00:35Z"
+ },
+ {
+  "query": "\"interview question\" + (LLM | GPT | \"language model\" | ChatGPT)",
+  "n_returned": 115,
+  "n_kept": 8,
+  "run_at_utc": "2026-12-05T06:02:23Z"
+ },
+ {
+  "query": "\"mock interview\" + (LLM | GPT | \"language model\" | ChatGPT)",
+  "n_returned": 80,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T06:02:25Z"
+ },
+ {
+  "query": "\"structured interview\" + (LLM | GPT | \"language model\" | ChatGPT)",
+  "n_returned": 1633,
+  "n_kept": 17,
+  "run_at_utc": "2026-12-05T06:02:43Z"
+ },
+ {
+  "query": "\"personality\" + (hiring | recruitment | \"job interview\") + (\"language model\" | LLM | GPT)",
+  "n_returned": 34,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:03:05Z"
+ },
+ {
+  "query": "\"talent acquisition\" + (\"language model\" | LLM | GPT | ChatGPT | AI)",
+  "n_returned": 622,
+  "n_kept": 34,
+  "run_at_utc": "2026-12-05T06:03:52Z"
+ },
+ {
+  "query": "\"job-candidate\" + (\"language model\" | LLM | GPT | BERT)",
+  "n_returned": 27,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T06:04:41Z"
+ },
+ {
+  "query": "\"candidate-job\" + (\"language model\" | LLM | GPT | BERT)",
+  "n_returned": 47,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:04:43Z"
+ },
+ {
+  "query": "recruitment + agent + (\"large language model\" | LLM)",
+  "n_returned": 148,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:05:01Z"
+ },
+ {
+  "query": "hiring + agent + (\"large language model\" | LLM)",
+  "n_returned": 65,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:05:48Z"
+ },
+ {
+  "query": "resume + benchmark + (\"language model\" | LLM | GPT)",
+  "n_returned": 94,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:05:51Z"
+ },
+ {
+  "query": "resume + generation + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 153,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:05:53Z"
+ },
+ {
+  "query": "resume + retrieval + (\"language model\" | LLM | embedding)",
+  "n_returned": 104,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:05:56Z"
+ },
+ {
+  "query": "\"gender bias\" + (job | hiring | recruitment) + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 66,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T06:05:58Z"
+ },
+ {
+  "query": "\"racial bias\" + (resume | hiring | recruitment) + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 14,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:06:16Z"
+ },
+ {
+  "query": "\"job ads\" + (\"language model\" | LLM | GPT | BERT | ChatGPT)",
+  "n_returned": 35,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T06:07:03Z"
+ },
+ {
+  "query": "employer + (\"language model\" | LLM | GPT | ChatGPT) + (hiring | job | applicants)",
+  "n_returned": 94,
+  "n_kept": 8,
+  "run_at_utc": "2026-12-05T06:07:06Z"
+ },
+ {
+  "query": "interviewer + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 5878,
+  "n_kept": 73,
+  "run_at_utc": "2026-12-05T06:07:08Z"
+ },
+ {
+  "query": "\"pre-employment\" + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 6,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:07:42Z"
+ },
+ {
+  "query": "\"employee selection\" + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 6,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:08:30Z"
+ },
+ {
+  "query": "\"job application\" + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 43,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:08:33Z"
+ },
+ {
+  "query": "\"job applications\" + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 43,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:08:35Z"
+ },
+ {
+  "query": "\"job title\" + (normalization | classification | matching) + (\"language model\" | LLM | BERT)",
+  "n_returned": 47,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T06:08:38Z"
+ },
+ {
+  "query": "skills + \"job postings\" + (\"language model\" | LLM | GPT | BERT)",
+  "n_returned": 77,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:10:26Z"
+ },
+ {
+  "query": "\"AI exposure\" + (\"job postings\" | occupations | employment) + (\"language model\" | LLM | GPT)",
+  "n_returned": 20,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T06:10:28Z"
+ },
+ {
+  "query": "\"career\" + (recommendation | \"path prediction\") + (\"language model\" | LLM | GPT) + (job | talent)",
+  "n_returned": 75,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:10:31Z"
+ },
+ {
+  "query": "\"person-job\" + (\"large language model\" | LLM | GPT)",
+  "n_returned": 17,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:10:49Z"
+ },
+ {
+  "query": "\"resume\" + \"job description\" + (\"large language model\" | LLM | GPT | embedding)",
+  "n_returned": 169,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T06:10:51Z"
+ },
+ {
+  "query": "\"recruitment\" + \"chatbot\" + (\"language model\" | LLM | GPT | ChatGPT)",
+  "n_returned": 103,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:10:53Z"
+ },
+ {
+  "query": "\"large language model\" + (\"job interview\" | \"interview\" + \"candidate\")",
+  "n_returned": 138,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:11:11Z"
+ },
+ {
+  "query": "\"competency\" + (hiring | recruitment | interview) + (\"language model\" | LLM | GPT)",
+  "n_returned": 171,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T06:12:00Z"
+ }
+]

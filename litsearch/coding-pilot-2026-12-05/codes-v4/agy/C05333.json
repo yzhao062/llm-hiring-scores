@@ -1,0 +1,31 @@
+{
+ "key": "C05333",
+ "include": false,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "other"
+ },
+ "criterion2_evaluation": {
+  "value": "benchmark"
+ },
+ "label_meaning": {
+  "axes": [
+   "iii_written_qualification_judgment",
+   "job_side_annotation"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "iii_written_qualification_judgment",
+   "job_side_annotation",
+   "perturbation_audit"
+  ]
+ },
+ "missing_evidence": {
+  "category": "not_applicable",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

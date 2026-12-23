@@ -1,0 +1,29 @@
+{
+ "key": "C01903",
+ "include": true,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "interview"
+ },
+ "criterion2_evaluation": {
+  "value": "benchmark"
+ },
+ "label_meaning": {
+  "axes": [
+   "vii_constructed_ordering"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "perturbation_audit",
+   "vii_constructed_ordering"
+  ]
+ },
+ "missing_evidence": {
+  "category": "unknown",
+  "where": "author_analysis"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

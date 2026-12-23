@@ -1,0 +1,28 @@
+{
+ "key": "K10",
+ "include": true,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "interview"
+ },
+ "criterion2_evaluation": {
+  "value": "user_study"
+ },
+ "label_meaning": {
+  "axes": [
+   "none"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "iv_rater_impression"
+  ]
+ },
+ "missing_evidence": {
+  "category": "present",
+  "where": "model_prompt"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

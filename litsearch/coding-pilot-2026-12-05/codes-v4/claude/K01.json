@@ -1,0 +1,29 @@
+{
+ "key": "K01",
+ "include": true,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "matching_or_ranking"
+ },
+ "criterion2_evaluation": {
+  "value": "benchmark"
+ },
+ "label_meaning": {
+  "axes": [
+   "v_organizational_decision"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "v_organizational_decision",
+   "perturbation_audit"
+  ]
+ },
+ "missing_evidence": {
+  "category": "no_rule_stated",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

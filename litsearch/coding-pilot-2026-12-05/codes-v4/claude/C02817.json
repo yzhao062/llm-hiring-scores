@@ -1,0 +1,29 @@
+{
+ "key": "C02817",
+ "include": true,
+ "criterion1_system": {
+  "value": "other_ml",
+  "task": "interview"
+ },
+ "criterion2_evaluation": {
+  "value": "field_experiment"
+ },
+ "label_meaning": {
+  "axes": [
+   "iii_written_qualification_judgment"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "iii_written_qualification_judgment",
+   "perturbation_audit"
+  ]
+ },
+ "missing_evidence": {
+  "category": "no_rule_stated",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "yes"
+ }
+}

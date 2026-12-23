@@ -1,0 +1,866 @@
+[
+ {
+  "query": "ALL: ACL Anthology anthology+abstracts.bib.gz; year 2023-2026 (2026 months after Oct dropped); title/abstract must match >=1 TASK term (resume|cv|curriculum vitae|hiring|hire|recruit*|job posting|job description|job ad|job advertisement|vacancy|person-job|job matching|job recommendation|candidate screening|applicant|job interview|interviewer|talent|employment|employer|labor market|workforce selection) AND >=1 MODEL term (language model|LLM|GPT|ChatGPT|generative AI|transformer|BERT|NLP|natural language processing)",
+  "n_returned": 270,
+  "n_kept": 262,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: resume",
+  "n_returned": 57,
+  "n_kept": 55,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: cv",
+  "n_returned": 36,
+  "n_kept": 36,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: curriculum vitae",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: hiring",
+  "n_returned": 44,
+  "n_kept": 42,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: hire",
+  "n_returned": 13,
+  "n_kept": 13,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: recruit",
+  "n_returned": 78,
+  "n_kept": 78,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: job posting",
+  "n_returned": 14,
+  "n_kept": 14,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: job description",
+  "n_returned": 10,
+  "n_kept": 10,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: job ad",
+  "n_returned": 5,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: job advertisement",
+  "n_returned": 10,
+  "n_kept": 10,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: vacancy",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: person-job",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: job matching",
+  "n_returned": 5,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: job recommendation",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: candidate screening",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: applicant",
+  "n_returned": 17,
+  "n_kept": 15,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: job interview",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: interviewer",
+  "n_returned": 16,
+  "n_kept": 15,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: talent",
+  "n_returned": 6,
+  "n_kept": 6,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: employment",
+  "n_returned": 20,
+  "n_kept": 19,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: employer",
+  "n_returned": 5,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: labor market",
+  "n_returned": 17,
+  "n_kept": 17,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK term: workforce selection",
+  "n_returned": 0,
+  "n_kept": 0,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=recruit & MODEL=LLM",
+  "n_returned": 43,
+  "n_kept": 43,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=recruit & MODEL=language model",
+  "n_returned": 42,
+  "n_kept": 42,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=resume & MODEL=LLM",
+  "n_returned": 41,
+  "n_kept": 39,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=hiring & MODEL=LLM",
+  "n_returned": 35,
+  "n_kept": 33,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=hiring & MODEL=language model",
+  "n_returned": 32,
+  "n_kept": 30,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=resume & MODEL=language model",
+  "n_returned": 29,
+  "n_kept": 27,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=cv & MODEL=NLP",
+  "n_returned": 18,
+  "n_kept": 18,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=recruit & MODEL=NLP",
+  "n_returned": 17,
+  "n_kept": 17,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=cv & MODEL=language model",
+  "n_returned": 15,
+  "n_kept": 15,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=employment & MODEL=LLM",
+  "n_returned": 13,
+  "n_kept": 12,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=recruit & MODEL=GPT",
+  "n_returned": 13,
+  "n_kept": 13,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=applicant & MODEL=LLM",
+  "n_returned": 12,
+  "n_kept": 11,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=applicant & MODEL=language model",
+  "n_returned": 12,
+  "n_kept": 11,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=cv & MODEL=LLM",
+  "n_returned": 12,
+  "n_kept": 12,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=interviewer & MODEL=LLM",
+  "n_returned": 12,
+  "n_kept": 11,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=cv & MODEL=natural language processing",
+  "n_returned": 11,
+  "n_kept": 11,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=employment & MODEL=language model",
+  "n_returned": 11,
+  "n_kept": 10,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=hire & MODEL=LLM",
+  "n_returned": 11,
+  "n_kept": 11,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=interviewer & MODEL=language model",
+  "n_returned": 10,
+  "n_kept": 10,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=hiring & MODEL=GPT",
+  "n_returned": 9,
+  "n_kept": 9,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job posting & MODEL=LLM",
+  "n_returned": 9,
+  "n_kept": 9,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=resume & MODEL=GPT",
+  "n_returned": 9,
+  "n_kept": 8,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=cv & MODEL=transformer",
+  "n_returned": 8,
+  "n_kept": 8,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=labor market & MODEL=language model",
+  "n_returned": 8,
+  "n_kept": 8,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=recruit & MODEL=natural language processing",
+  "n_returned": 8,
+  "n_kept": 8,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=hire & MODEL=language model",
+  "n_returned": 7,
+  "n_kept": 7,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job posting & MODEL=language model",
+  "n_returned": 7,
+  "n_kept": 7,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=recruit & MODEL=transformer",
+  "n_returned": 7,
+  "n_kept": 7,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=talent & MODEL=LLM",
+  "n_returned": 6,
+  "n_kept": 6,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=cv & MODEL=BERT",
+  "n_returned": 5,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=employment & MODEL=NLP",
+  "n_returned": 5,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=hire & MODEL=GPT",
+  "n_returned": 5,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job advertisement & MODEL=language model",
+  "n_returned": 5,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job description & MODEL=LLM",
+  "n_returned": 5,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=labor market & MODEL=LLM",
+  "n_returned": 5,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=recruit & MODEL=BERT",
+  "n_returned": 5,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=resume & MODEL=BERT",
+  "n_returned": 5,
+  "n_kept": 5,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=employment & MODEL=natural language processing",
+  "n_returned": 4,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job description & MODEL=language model",
+  "n_returned": 4,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job matching & MODEL=language model",
+  "n_returned": 4,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=labor market & MODEL=GPT",
+  "n_returned": 4,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=labor market & MODEL=NLP",
+  "n_returned": 4,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=labor market & MODEL=transformer",
+  "n_returned": 4,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=talent & MODEL=language model",
+  "n_returned": 4,
+  "n_kept": 4,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=applicant & MODEL=GPT",
+  "n_returned": 3,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=cv & MODEL=GPT",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=employer & MODEL=language model",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=hiring & MODEL=NLP",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job advertisement & MODEL=LLM",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job advertisement & MODEL=transformer",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job posting & MODEL=BERT",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job posting & MODEL=NLP",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job posting & MODEL=natural language processing",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=resume & MODEL=NLP",
+  "n_returned": 3,
+  "n_kept": 3,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=applicant & MODEL=BERT",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=applicant & MODEL=NLP",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=applicant & MODEL=natural language processing",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=employer & MODEL=GPT",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=employer & MODEL=LLM",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=employment & MODEL=GPT",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=hire & MODEL=BERT",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=hire & MODEL=ChatGPT",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=interviewer & MODEL=transformer",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job ad & MODEL=language model",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job ad & MODEL=transformer",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job advertisement & MODEL=BERT",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job advertisement & MODEL=NLP",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job advertisement & MODEL=natural language processing",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job description & MODEL=BERT",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job description & MODEL=natural language processing",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job matching & MODEL=LLM",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job posting & MODEL=transformer",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job recommendation & MODEL=LLM",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=labor market & MODEL=BERT",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=labor market & MODEL=natural language processing",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=recruit & MODEL=ChatGPT",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=recruit & MODEL=generative AI",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=resume & MODEL=natural language processing",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=resume & MODEL=transformer",
+  "n_returned": 2,
+  "n_kept": 2,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=applicant & MODEL=ChatGPT",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=applicant & MODEL=generative AI",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=applicant & MODEL=transformer",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=cv & MODEL=ChatGPT",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=cv & MODEL=generative AI",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=employer & MODEL=NLP",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=employer & MODEL=natural language processing",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=employment & MODEL=BERT",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=employment & MODEL=transformer",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=hire & MODEL=NLP",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=hire & MODEL=transformer",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=hiring & MODEL=BERT",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=hiring & MODEL=natural language processing",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=hiring & MODEL=transformer",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=interviewer & MODEL=BERT",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=interviewer & MODEL=ChatGPT",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=interviewer & MODEL=GPT",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job ad & MODEL=BERT",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job ad & MODEL=LLM",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job ad & MODEL=NLP",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job advertisement & MODEL=GPT",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job description & MODEL=NLP",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job description & MODEL=generative AI",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job description & MODEL=transformer",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job interview & MODEL=GPT",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job interview & MODEL=LLM",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job interview & MODEL=NLP",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job interview & MODEL=language model",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job interview & MODEL=natural language processing",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job matching & MODEL=transformer",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job posting & MODEL=GPT",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job recommendation & MODEL=NLP",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job recommendation & MODEL=language model",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=job recommendation & MODEL=natural language processing",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=labor market & MODEL=ChatGPT",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=person-job & MODEL=LLM",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=person-job & MODEL=language model",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=resume & MODEL=generative AI",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=talent & MODEL=ChatGPT",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=talent & MODEL=GPT",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ },
+ {
+  "query": "TASK=vacancy & MODEL=LLM",
+  "n_returned": 1,
+  "n_kept": 1,
+  "run_at_utc": "2026-12-05T05:20:13Z"
+ }
+]

@@ -1,0 +1,30 @@
+{
+ "key": "C07122",
+ "include": true,
+ "criterion1_system": {
+  "value": "transformer_nlp",
+  "task": "matching_or_ranking"
+ },
+ "criterion2_evaluation": {
+  "value": "benchmark"
+ },
+ "label_meaning": {
+  "axes": [
+   "vii_constructed_ordering",
+   "job_side_annotation"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "vii_constructed_ordering",
+   "job_side_annotation"
+  ]
+ },
+ "missing_evidence": {
+  "category": "no_rule_stated",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

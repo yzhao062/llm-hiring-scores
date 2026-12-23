@@ -1,0 +1,70 @@
+{
+ "K01": {
+  "corpus_id": "matching-confit-v2",
+  "title": "CONFIT V2: Improving Resume-Job Matching using Hypothetical Resume Embedding and Runner-Up Hard-Negative Mining"
+ },
+ "K02": {
+  "corpus_id": "matching-confit-v3",
+  "title": "ConFit v3: Improving Resume-Job Matching with LLM-based Re-Ranking"
+ },
+ "K03": {
+  "corpus_id": "matching-efficient-encoders",
+  "title": "Efficient Text Encoders for Labor Market Analysis"
+ },
+ "K04": {
+  "corpus_id": "matching-chekin-interpretable",
+  "title": "Building Interpretable Feature Representations for Resume–Vacancy Matching by Distilling Production LLM Signals"
+ },
+ "K05": {
+  "corpus_id": "interviews-e-avi",
+  "title": "E-AVI: Evidence-Grounded Multimodal Assessment for Automated Video Interviews"
+ },
+ "K06": {
+  "corpus_id": "interviews-recruitview",
+  "title": "RECRUITVIEW: A Multimodal Dataset for Predicting Personality and Interview Performance for Human Resources Applications"
+ },
+ "K07": {
+  "corpus_id": "interviews-interviewbench",
+  "title": "InterviewBench: Benchmarking Large Language Models as Interviewers"
+ },
+ "K08": {
+  "corpus_id": "interviews-voice-ai-in-firms",
+  "title": "Voice AI in Firms: A Natural Field Experiment on Automated Job Interviews"
+ },
+ "K09": {
+  "corpus_id": "interviews-better-together",
+  "title": "Better Together: Quantifying the Benefits of AI-Assisted Recruitment"
+ },
+ "K10": {
+  "corpus_id": "interviews-zara",
+  "title": "Zara: An LLM-based Candidate Interview Feedback System"
+ },
+ "K11": {
+  "corpus_id": "validity-human-llm-matching",
+  "title": "Human and LLM-Based Resume Matching: An Observational Study"
+ },
+ "K12": {
+  "corpus_id": "validity-invisible-filters",
+  "title": "Invisible Filters: Cultural Bias in Hiring Evaluations Using Large Language Models"
+ },
+ "K13": {
+  "corpus_id": "validity-jobfair",
+  "title": "JobFair: A Framework for Benchmarking Gender Hiring Bias in Large Language Models"
+ },
+ "K14": {
+  "corpus_id": "validity-rozado-position-gender",
+  "title": "Gender and Positional Biases in LLM-Based Hiring Decisions: Evidence from Comparative CV/Résumé Evaluations"
+ },
+ "K15": {
+  "corpus_id": "validity-prompt-injection",
+  "title": "Prompt Injection in Automated Résumé Screening with Large Language Models: Single and Multi-Injection Settings"
+ },
+ "K16": {
+  "corpus_id": "validity-evaluating-pitfalls",
+  "title": "Evaluating the Promise and Pitfalls of LLMs in Hiring Decisions"
+ },
+ "K17": {
+  "corpus_id": "validity-measuring-validity",
+  "title": "Measuring Validity in LLM-based Resume Screening"
+ }
+}

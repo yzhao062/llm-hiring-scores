@@ -1,0 +1,28 @@
+{
+ "key": "C02745",
+ "include": false,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "other"
+ },
+ "criterion2_evaluation": {
+  "value": "benchmark"
+ },
+ "label_meaning": {
+  "axes": [
+   "job_side_annotation"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "job_side_annotation"
+  ]
+ },
+ "missing_evidence": {
+  "category": "not_applicable",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

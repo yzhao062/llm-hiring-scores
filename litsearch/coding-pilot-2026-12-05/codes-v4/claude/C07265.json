@@ -1,0 +1,28 @@
+{
+ "key": "C07265",
+ "include": true,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "matching_or_ranking"
+ },
+ "criterion2_evaluation": {
+  "value": "benchmark"
+ },
+ "label_meaning": {
+  "axes": [
+   "job_side_annotation"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "job_side_annotation"
+  ]
+ },
+ "missing_evidence": {
+  "category": "no_rule_stated",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}

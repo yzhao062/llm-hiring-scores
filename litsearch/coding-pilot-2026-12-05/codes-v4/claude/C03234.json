@@ -1,0 +1,30 @@
+{
+ "key": "C03234",
+ "include": false,
+ "criterion1_system": {
+  "value": "llm",
+  "task": "other"
+ },
+ "criterion2_evaluation": {
+  "value": "user_study"
+ },
+ "label_meaning": {
+  "axes": [
+   "iii_written_qualification_judgment",
+   "iv_rater_impression"
+  ]
+ },
+ "endpoint": {
+  "axes": [
+   "iii_written_qualification_judgment",
+   "iv_rater_impression"
+  ]
+ },
+ "missing_evidence": {
+  "category": "no_rule_stated",
+  "where": "none"
+ },
+ "cost_reported": {
+  "value": "no"
+ }
+}
